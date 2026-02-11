@@ -1,0 +1,23 @@
+- [X] Choose date
+- [X] Contact Venue
+- [X] Choose earlybird date
+- [X] Produce confirmation to send to users
+- [X] Set up Tally.so enrolment forms
+  - [X] In-Person
+    - [X] Full Price
+    - [X] Earlybird
+  - [X] Online on Zoom
+    - [X] Full Price
+    - [X] Earlybird
+- [X] Add to the Bromley Mindfulness website
+  - [X] home page
+  - [X] courses page
+- [ ] Promote date confirmation and earlybird date
+- [ ] Create Events
+    - [ ] Eventbrite
+    - [ ] Facebook
+    - [ ] Insta
+    - [ ] Social media
+        - [ ] Facebook
+        - [ ] Insta
+        - [ ] X.com

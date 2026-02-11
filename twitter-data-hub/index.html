@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Knowledge Base</title>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 260px;
+            background: #fff;
+            border-right: 1px solid #e0e0e0;
+            padding: 20px;
+            position: fixed;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .sidebar h1 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .sidebar h2 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: #888;
+            margin: 20px 0 10px;
+        }
+
+        .search-box {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .search-box:focus {
+            outline: none;
+            border-color: #007aff;
+        }
+
+        .sort-toggle {
+            display: flex;
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+
+        .sort-btn {
+            flex: 1;
+            padding: 6px 10px;
+            border: 1px solid #ddd;
+            background: #fff;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            cursor: pointer;
+        }
+
+        .sort-btn.active {
+            background: #007aff;
+            color: #fff;
+            border-color: #007aff;
+        }
+
+        .category-list {
+            list-style: none;
+        }
+
+        .category-item {
+            padding: 8px 12px;
+            margin: 4px 0;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.15s;
+        }
+
+        .category-item:hover {
+            background: #f0f0f0;
+        }
+
+        .category-item.active {
+            background: #007aff;
+            color: #fff;
+        }
+
+        .category-count {
+            background: rgba(0,0,0,0.1);
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.75rem;
+        }
+
+        .category-item.active .category-count {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .add-category {
+            display: flex;
+            gap: 5px;
+            margin-top: 10px;
+        }
+
+        .add-category input {
+            flex: 1;
+            padding: 6px 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 0.85rem;
+        }
+
+        .add-category button {
+            padding: 6px 12px;
+            background: #28a745;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+
+        .stats {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        /* Main content */
+        .main {
+            flex: 1;
+            margin-left: 260px;
+            padding: 20px 30px;
+        }
+
+        .items-header {
+            margin-bottom: 20px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .item-card {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px 24px;
+            margin-bottom: 16px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+
+        .item-date {
+            font-size: 0.8rem;
+            color: #888;
+        }
+
+        .item-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 10px;
+            background: #e8f4fd;
+            color: #0066cc;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+
+        .tag:hover {
+            background: #d0e8f9;
+        }
+
+        .tag .remove {
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+
+        .tag .remove:hover {
+            opacity: 1;
+        }
+
+        .add-tag-btn {
+            padding: 4px 10px;
+            background: #f0f0f0;
+            color: #666;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            cursor: pointer;
+            border: 1px dashed #ccc;
+        }
+
+        .add-tag-btn:hover {
+            background: #e8e8e8;
+        }
+
+        .tag-dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .tag-dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            z-index: 100;
+            min-width: 150px;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .tag-dropdown-content.show {
+            display: block;
+        }
+
+        .tag-dropdown-item {
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+
+        .tag-dropdown-item:hover {
+            background: #f0f0f0;
+        }
+
+        .item-content {
+            font-size: 0.95rem;
+            line-height: 1.7;
+            max-height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .item-content.expanded {
+            max-height: none;
+        }
+
+        .item-content:not(.expanded)::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(transparent, #fff);
+        }
+
+        .item-content h1 { font-size: 1.3rem; margin: 16px 0 8px; }
+        .item-content h2 { font-size: 1.15rem; margin: 14px 0 6px; }
+        .item-content h3 { font-size: 1rem; margin: 12px 0 6px; }
+        .item-content p { margin: 8px 0; }
+        .item-content ul, .item-content ol { margin: 8px 0 8px 20px; }
+        .item-content li { margin: 4px 0; }
+        .item-content code { background: #f4f4f4; padding: 2px 6px; border-radius: 3px; font-size: 0.85em; }
+        .item-content pre { background: #f4f4f4; padding: 12px; border-radius: 6px; overflow-x: auto; margin: 12px 0; }
+        .item-content pre code { background: none; padding: 0; }
+        .item-content blockquote { border-left: 3px solid #ddd; padding-left: 12px; color: #666; margin: 12px 0; }
+        .item-content a { color: #007aff; }
+
+        .expand-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 6px 12px;
+            background: #f0f0f0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .expand-btn:hover {
+            background: #e0e0e0;
+        }
+
+        /* Loading state */
+        .loading {
+            text-align: center;
+            padding: 60px;
+            color: #888;
+        }
+
+        /* Empty state */
+        .empty-state {
+            text-align: center;
+            padding: 60px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside class="sidebar">
+            <h1>Research KB</h1>
+
+            <input type="text" class="search-box" id="searchBox" placeholder="Search content...">
+
+            <div class="sort-toggle">
+                <button class="sort-btn active" data-sort="newest">Newest</button>
+                <button class="sort-btn" data-sort="oldest">Oldest</button>
+            </div>
+
+            <h2>Categories</h2>
+            <ul class="category-list" id="categoryList"></ul>
+
+            <div class="add-category">
+                <input type="text" id="newCategoryInput" placeholder="New category">
+                <button id="addCategoryBtn">+</button>
+            </div>
+
+            <div class="stats" id="stats"></div>
+        </aside>
+
+        <main class="main" id="main">
+            <div class="loading">Loading research items...</div>
+        </main>
+    </div>
+
+    <script>
+        // Configuration
+        const JSON_FILES = [
+            'DraftsExport-Research_Tag_2026-02-03.JSON',
+            'DraftsExport-Research_Tag_2026-02-03-2.JSON',
+            'DraftsExport-Research_Tag_2026-02-03-0.JSON'
+        ];
+
+        const DEFAULT_CATEGORIES = [
+            'ai-tools',
+            'marketing',
+            'automation',
+            'n8n',
+            'business-strategy',
+            'technical-guides'
+        ];
+
+        const STORAGE_KEY = 'research-kb-categories';
+        const CUSTOM_CATEGORIES_KEY = 'research-kb-custom-categories';
+
+        // Default category assignments (pre-categorized)
+        const DEFAULT_ASSIGNMENTS = {
+            // File 1: DraftsExport-Research_Tag_2026-02-03.JSON
+            "3D2939F9-1994-464A-A62B-7E9E02EE3743": ["ai-tools"],
+            "E0F7CA51-9872-40BB-AABD-A01567BF5A49": ["ai-tools"],
+            "14EB8DA6-F8EE-4758-AE25-E28A5809D518": ["ai-tools", "technical-guides"],
+            "C533C097-E3B1-4682-BCB8-4BAB2F30C314": ["ai-tools", "business-strategy", "automation", "n8n"],
+            "52090FEC-2F64-485F-AA25-8B99D1AFDE49": ["automation", "technical-guides", "n8n"],
+            "EE04AF3E-681D-4623-8EE5-E9B150124E0C": ["business-strategy", "ai-tools"],
+            "EAFB32A5-321F-4BA4-B46D-F6D83F43CFE7": ["ai-tools", "technical-guides"],
+            "084616C2-0831-4504-BF4B-98B23943D45F": ["ai-tools", "technical-guides"],
+            "7B25BDD6-1FCD-45BF-8F2A-1FFEDD000700": ["automation", "ai-tools", "business-strategy", "n8n"],
+            "2D6E7B2F-95A2-4CAE-B3BF-83795B675C25": ["ai-tools", "technical-guides"],
+            // File 2: DraftsExport-Research_Tag_2026-02-03-2.JSON
+            "C98CCFB2-2099-4420-ABC3-216B3BFC74EE": ["ai-tools", "technical-guides"],
+            "8C928B73-EFB7-4706-A90D-EC806B71C3E7": ["ai-tools", "automation"],
+            "083B52F2-97C2-43F2-8B79-400A762EAC52": ["automation", "ai-tools"],
+            "17079924-D85B-45D1-8695-73EA4FB6C8DD": ["ai-tools", "automation"],
+            "A0F59A6F-42E6-40DC-9B27-F04796573428": ["ai-tools", "technical-guides"],
+            "301A8BDA-9F6C-45D7-B617-3DEF0FBBD1CB": ["technical-guides", "ai-tools"],
+            "F8DAD3BB-C1DA-4C32-8113-BB85BCCEE44F": ["automation", "ai-tools"],
+            "09572B24-2D0F-4EC2-8D30-8E57071A21AA": ["automation", "technical-guides"],
+            "7C9E7DAD-51D2-4AD3-95C9-679F9A82793F": ["ai-tools", "automation", "n8n"],
+            "177F4AB5-A4AF-43B5-97CF-8D1D9DC764AE": ["ai-tools"],
+            "21A35EBA-A88D-4A14-A557-92EBBCCC9830": ["ai-tools", "automation"],
+            "922F63E6-D96F-4864-814A-56BFE23026D1": ["ai-tools"],
+            "F9BADB3B-74B8-4967-A66F-104DFA00C014": ["ai-tools", "technical-guides"],
+            "14116945-D0D0-4C9B-8375-E532BBF39B04": ["ai-tools", "technical-guides"],
+            "BC95CD00-F8F0-4D63-B449-234C231AAAC0": ["ai-tools", "automation"],
+            "B2A3B00F-80A4-4885-889F-D11F9DA1BFA1": ["automation", "ai-tools"],
+            "248CAF2E-F94A-417A-AD17-711886A9EA08": ["ai-tools", "automation"],
+            "A80053DC-CC55-4FE4-B454-BBCC9ED5CDE0": ["ai-tools", "automation", "technical-guides"],
+            // File 3: DraftsExport-Research_Tag_2026-02-03-0.JSON
+            "5F820161-B3C2-4840-91E2-6355CC6D34D4": ["ai-tools", "technical-guides"],
+            "B381918C-1502-4156-B85E-CD82A4DBF555": ["ai-tools", "automation"],
+            "5BEFE0B1-5C73-4018-AD0E-6F85AE400AF0": ["ai-tools", "automation"],
+            "4D8637D8-C24C-4E80-90B0-0B27C9286C00": ["ai-tools", "marketing"],
+            "0CA30FC0-82B8-45F6-9C42-9BB28929C441": ["ai-tools"],
+            "5BCF1CDB-CEFE-42B6-A64C-FF47196B65F0": ["ai-tools", "business-strategy"],
+            "52ABAC77-AA07-46E3-8AA8-74AD894E3E46": ["ai-tools", "marketing"]
+        };
+
+        // State
+        let items = [];
+        let categoryAssignments = {};
+        let customCategories = [];
+        let activeFilter = 'all';
+        let searchQuery = '';
+        let sortOrder = 'newest';
+
+        // Load data
+        async function loadData() {
+            try {
+                const fetchPromises = JSON_FILES.map(file =>
+                    fetch(file).then(r => r.json()).catch(() => [])
+                );
+                const results = await Promise.all(fetchPromises);
+                items = results.flat();
+
+                // Load saved state, merging with defaults
+                const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+                // Use defaults for any items not already in saved state
+                categoryAssignments = { ...DEFAULT_ASSIGNMENTS, ...saved };
+                customCategories = JSON.parse(localStorage.getItem(CUSTOM_CATEGORIES_KEY) || '[]');
+                // Save merged state
+                saveState();
+
+                render();
+            } catch (error) {
+                document.getElementById('main').innerHTML = `
+                    <div class="empty-state">
+                        <h2>Error loading data</h2>
+                        <p>Make sure you're running a local server.</p>
+                        <p><code>python -m http.server 8000</code></p>
+                        <p>Then visit <a href="http://localhost:8000">http://localhost:8000</a></p>
+                    </div>
+                `;
+            }
+        }
+
+        // Save state
+        function saveState() {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(categoryAssignments));
+            localStorage.setItem(CUSTOM_CATEGORIES_KEY, JSON.stringify(customCategories));
+        }
+
+        // Get all categories
+        function getAllCategories() {
+            return [...DEFAULT_CATEGORIES, ...customCategories];
+        }
+
+        // Get categories for an item
+        function getItemCategories(uuid) {
+            return categoryAssignments[uuid] || [];
+        }
+
+        // Add category to item
+        function addCategoryToItem(uuid, category) {
+            if (!categoryAssignments[uuid]) {
+                categoryAssignments[uuid] = [];
+            }
+            if (!categoryAssignments[uuid].includes(category)) {
+                categoryAssignments[uuid].push(category);
+                saveState();
+                render();
+            }
+        }
+
+        // Remove category from item
+        function removeCategoryFromItem(uuid, category) {
+            if (categoryAssignments[uuid]) {
+                categoryAssignments[uuid] = categoryAssignments[uuid].filter(c => c !== category);
+                if (categoryAssignments[uuid].length === 0) {
+                    delete categoryAssignments[uuid];
+                }
+                saveState();
+                render();
+            }
+        }
+
+        // Add custom category
+        function addCustomCategory(name) {
+            const normalized = name.toLowerCase().trim().replace(/\s+/g, '-');
+            if (normalized && !getAllCategories().includes(normalized)) {
+                customCategories.push(normalized);
+                saveState();
+                render();
+            }
+        }
+
+        // Get category counts
+        function getCategoryCounts() {
+            const counts = { all: items.length, uncategorized: 0 };
+            getAllCategories().forEach(cat => counts[cat] = 0);
+
+            items.forEach(item => {
+                const cats = getItemCategories(item.uuid);
+                if (cats.length === 0) {
+                    counts.uncategorized++;
+                }
+                cats.forEach(cat => {
+                    if (counts[cat] !== undefined) counts[cat]++;
+                });
+            });
+
+            return counts;
+        }
+
+        // Filter and sort items
+        function getFilteredItems() {
+            let filtered = items;
+
+            // Apply category filter
+            if (activeFilter === 'uncategorized') {
+                filtered = filtered.filter(item => getItemCategories(item.uuid).length === 0);
+            } else if (activeFilter !== 'all') {
+                filtered = filtered.filter(item => getItemCategories(item.uuid).includes(activeFilter));
+            }
+
+            // Apply search filter
+            if (searchQuery) {
+                const query = searchQuery.toLowerCase();
+                filtered = filtered.filter(item =>
+                    item.content.toLowerCase().includes(query)
+                );
+            }
+
+            // Sort
+            filtered.sort((a, b) => {
+                const dateA = new Date(a.created_at);
+                const dateB = new Date(b.created_at);
+                return sortOrder === 'newest' ? dateB - dateA : dateA - dateB;
+            });
+
+            return filtered;
+        }
+
+        // Extract title from content
+        function extractTitle(content) {
+            const lines = content.split('\n');
+            for (const line of lines) {
+                const trimmed = line.trim();
+                if (trimmed && !trimmed.startsWith('#')) {
+                    return trimmed.substring(0, 100) + (trimmed.length > 100 ? '...' : '');
+                }
+                if (trimmed.startsWith('#')) {
+                    return trimmed.replace(/^#+\s*/, '').substring(0, 100);
+                }
+            }
+            return 'Untitled';
+        }
+
+        // Format date
+        function formatDate(dateStr) {
+            const date = new Date(dateStr);
+            return date.toLocaleDateString('en-GB', {
+                day: 'numeric',
+                month: 'short',
+                year: 'numeric'
+            });
+        }
+
+        // Render sidebar
+        function renderSidebar() {
+            const counts = getCategoryCounts();
+            const categories = getAllCategories();
+
+            let html = `
+                <li class="category-item ${activeFilter === 'all' ? 'active' : ''}" data-filter="all">
+                    <span>All Items</span>
+                    <span class="category-count">${counts.all}</span>
+                </li>
+                <li class="category-item ${activeFilter === 'uncategorized' ? 'active' : ''}" data-filter="uncategorized">
+                    <span>Uncategorized</span>
+                    <span class="category-count">${counts.uncategorized}</span>
+                </li>
+            `;
+
+            categories.forEach(cat => {
+                html += `
+                    <li class="category-item ${activeFilter === cat ? 'active' : ''}" data-filter="${cat}">
+                        <span>${cat}</span>
+                        <span class="category-count">${counts[cat] || 0}</span>
+                    </li>
+                `;
+            });
+
+            document.getElementById('categoryList').innerHTML = html;
+
+            // Stats
+            const categorized = items.length - counts.uncategorized;
+            document.getElementById('stats').innerHTML = `
+                ${items.length} items total<br>
+                ${categorized} categorized (${Math.round(categorized/items.length*100)}%)
+            `;
+        }
+
+        // Render items
+        function renderItems() {
+            const filtered = getFilteredItems();
+            const main = document.getElementById('main');
+
+            if (filtered.length === 0) {
+                main.innerHTML = '<div class="empty-state">No items match your filters</div>';
+                return;
+            }
+
+            let html = `<div class="items-header">Showing ${filtered.length} item${filtered.length !== 1 ? 's' : ''}</div>`;
+
+            filtered.forEach(item => {
+                const itemCats = getItemCategories(item.uuid);
+                const availableCats = getAllCategories().filter(c => !itemCats.includes(c));
+
+                html += `
+                    <article class="item-card" data-uuid="${item.uuid}">
+                        <div class="item-header">
+                            <span class="item-date">${formatDate(item.created_at)}</span>
+                            <div class="item-tags">
+                                ${itemCats.map(cat => `
+                                    <span class="tag" data-category="${cat}">
+                                        ${cat}
+                                        <span class="remove" data-uuid="${item.uuid}" data-category="${cat}">&times;</span>
+                                    </span>
+                                `).join('')}
+                                <div class="tag-dropdown">
+                                    <span class="add-tag-btn">+ Add tag</span>
+                                    <div class="tag-dropdown-content">
+                                        ${availableCats.map(cat => `
+                                            <div class="tag-dropdown-item" data-uuid="${item.uuid}" data-category="${cat}">${cat}</div>
+                                        `).join('')}
+                                        ${availableCats.length === 0 ? '<div class="tag-dropdown-item" style="color:#888">All tags assigned</div>' : ''}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item-content" id="content-${item.uuid}">
+                            ${marked.parse(item.content)}
+                        </div>
+                        <button class="expand-btn" data-uuid="${item.uuid}">Show more</button>
+                    </article>
+                `;
+            });
+
+            main.innerHTML = html;
+        }
+
+        // Main render
+        function render() {
+            renderSidebar();
+            renderItems();
+            attachEventListeners();
+        }
+
+        // Event listeners
+        function attachEventListeners() {
+            // Category filter clicks
+            document.querySelectorAll('.category-item').forEach(el => {
+                el.addEventListener('click', () => {
+                    activeFilter = el.dataset.filter;
+                    render();
+                });
+            });
+
+            // Tag removal
+            document.querySelectorAll('.tag .remove').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    removeCategoryFromItem(el.dataset.uuid, el.dataset.category);
+                });
+            });
+
+            // Tag dropdown toggle
+            document.querySelectorAll('.add-tag-btn').forEach(el => {
+                el.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    const dropdown = el.nextElementSibling;
+                    document.querySelectorAll('.tag-dropdown-content').forEach(d => {
+                        if (d !== dropdown) d.classList.remove('show');
+                    });
+                    dropdown.classList.toggle('show');
+                });
+            });
+
+            // Tag dropdown selection
+            document.querySelectorAll('.tag-dropdown-item').forEach(el => {
+                if (el.dataset.uuid) {
+                    el.addEventListener('click', () => {
+                        addCategoryToItem(el.dataset.uuid, el.dataset.category);
+                    });
+                }
+            });
+
+            // Expand/collapse
+            document.querySelectorAll('.expand-btn').forEach(el => {
+                el.addEventListener('click', () => {
+                    const content = document.getElementById(`content-${el.dataset.uuid}`);
+                    const isExpanded = content.classList.toggle('expanded');
+                    el.textContent = isExpanded ? 'Show less' : 'Show more';
+                });
+            });
+
+            // Close dropdowns on outside click
+            document.addEventListener('click', () => {
+                document.querySelectorAll('.tag-dropdown-content').forEach(d => {
+                    d.classList.remove('show');
+                });
+            });
+        }
+
+        // Search
+        document.getElementById('searchBox').addEventListener('input', (e) => {
+            searchQuery = e.target.value;
+            renderItems();
+            attachEventListeners();
+        });
+
+        // Sort
+        document.querySelectorAll('.sort-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                sortOrder = btn.dataset.sort;
+                document.querySelectorAll('.sort-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                renderItems();
+                attachEventListeners();
+            });
+        });
+
+        // Add custom category
+        document.getElementById('addCategoryBtn').addEventListener('click', () => {
+            const input = document.getElementById('newCategoryInput');
+            if (input.value.trim()) {
+                addCustomCategory(input.value);
+                input.value = '';
+            }
+        });
+
+        document.getElementById('newCategoryInput').addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                document.getElementById('addCategoryBtn').click();
+            }
+        });
+
+        // Initialize
+        loadData();
+    </script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Robert's Business Ecosystem</title>
+    <dateCreated>2025-12-11</dateCreated>
+  </head>
+  <body>
+    <outline text="Goals Timeline">
+      <outline text="Short-Term (January 2025)">
+        <outline text="Fill 5-week MBR course (starts Jan 20) - PRIMARY"/>
+        <outline text="Fill 4-week Sleep course (starts Jan 19) - SECONDARY"/>
+      </outline>
+      <outline text="Medium-Term (by March 2025)">
+        <outline text="Increase MRR by 20%+ (currently ~£900/month)"/>
+        <outline text="Methods: upsell to Deepening, new paid subscribers"/>
+      </outline>
+      <outline text="Long-Term (by end 2026)">
+        <outline text="Double MRR to £1,800-2,000/month"/>
+        <outline text="Income from in-person training"/>
+      </outline>
+    </outline>
+    
+    <outline text="Websites &amp; Platforms">
+      <outline text="bromleymindfulness.org.uk (GoDaddy)">
+        <outline text="Role: Central hub for in-person offerings"/>
+        <outline text="Courses"/>
+        <outline text="Classes"/>
+        <outline text="Retreats"/>
+        <outline text="Newsletter signup → MailerLite"/>
+      </outline>
+      <outline text="meditationcourse.live (Ghost.org)">
+        <outline text="Role: Online subscription community"/>
+        <outline text="Weekly Insights roundup (public)"/>
+        <outline text="£14/month subscription"/>
+      </outline>
+      <outline text="meditationhub.app">
+        <outline text="Role: Link aggregation"/>
+      </outline>
+    </outline>
+    
+    <outline text="Products &amp; Services">
+      <outline text="Courses (Cohort-Based)">
+        <outline text="5-week Mindfulness-Based Resilience">
+          <outline text="Online + In-person"/>
+          <outline text="2 hours/night"/>
+          <outline text="Includes 3 free months meditation course"/>
+          <outline text="Next: Jan 20, 2025"/>
+        </outline>
+        <outline text="4-week Sleep Course">
+          <outline text="Next: Jan 19, 2025"/>
+        </outline>
+      </outline>
+      <outline text="Subscriptions (Recurring)">
+        <outline text="The Meditation Course - £14/month">
+          <outline text="4 online group Zoom classes/week"/>
+        </outline>
+        <outline text="Deepening Course - £47/month">
+          <outline text="In-person classes (Bromley Common)"/>
+          <outline text="Online training"/>
+          <outline text="Fortnightly in-depth class"/>
+        </outline>
+      </outline>
+      <outline text="Classes &amp; Retreats">
+        <outline text="Saturday morning meditation (Bromley Common)"/>
+        <outline text="Retreats in Kent"/>
+      </outline>
+    </outline>
+    
+    <outline text="Marketing Channels">
+      <outline text="Social Media - Bromley Mindfulness (ACTIVE)">
+        <outline text="Facebook - daily microlearning"/>
+        <outline text="Instagram - daily microlearning"/>
+        <outline text="X.com - daily microlearning"/>
+        <outline text="Building into Meditation Manual"/>
+        <outline text="~2,000 followers, ~200 views/post organic"/>
+      </outline>
+      <outline text="Social Media - The Meditation Course (DORMANT)">
+        <outline text="Facebook"/>
+        <outline text="Instagram"/>
+        <outline text="X.com"/>
+        <outline text="Reason: avoiding content duplication"/>
+      </outline>
+      <outline text="YouTube">
+        <outline text="Bromley Mindfulness channel"/>
+        <outline text="The Meditation Course channel"/>
+      </outline>
+      <outline text="Podcast: The Meditation Course">
+        <outline text="~220 episodes since 2019"/>
+        <outline text="Audio-edited class recordings"/>
+        <outline text="Used to support training"/>
+      </outline>
+      <outline text="Email Marketing">
+        <outline text="Bromley Mindfulness Newsletter (MailerLite)">
+          <outline text="Fortnightly"/>
+          <outline text="Classes, courses, retreats"/>
+          <outline text="Moving to include educational content"/>
+        </outline>
+        <outline text="Weekly Insights (Ghost.org)">
+          <outline text="Weekly roundup of social posts"/>
+          <outline text="Public - drives free subscriptions"/>
+        </outline>
+      </outline>
+    </outline>
+    
+    <outline text="Content Assets">
+      <outline text="Recorded Training">
+        <outline text="Hundreds of hours"/>
+        <outline text="Topics: mindfulness, meditation, resilience, focus, anxiety, stress, etc."/>
+      </outline>
+      <outline text="Transcripts">
+        <outline text="Hundreds available"/>
+        <outline text="More in process"/>
+      </outline>
+      <outline text="Daily Microlearning Posts">
+        <outline text="Running since October 2024"/>
+        <outline text="Building into Meditation Manual"/>
+      </outline>
+    </outline>
+    
+    <outline text="Customer Journey">
+      <outline text="1. Social Media Microlearning (awareness, value)"/>
+      <outline text="2. Newsletter / Website Visit"/>
+      <outline text="3. 5-Week Course (includes 3 free months)"/>
+      <outline text="4. Meditation Course £14/month (retention)"/>
+      <outline text="5. Deepening Course £47/month (upsell)"/>
+    </outline>
+    
+    <outline text="Revenue Streams">
+      <outline text="One-Time">
+        <outline text="Courses"/>
+        <outline text="Retreats"/>
+        <outline text="Future: In-person training"/>
+      </outline>
+      <outline text="Recurring (MRR ~£900)">
+        <outline text="Meditation Course - £14/month"/>
+        <outline text="Deepening Course - £47/month"/>
+      </outline>
+    </outline>
+    
+    <outline text="Team">
+      <outline text="Fran - Billing + consultancy"/>
+      <outline text="Matt - Transcription"/>
+      <outline text="Sue - Educational content"/>
+    </outline>
+    
+    <outline text="Questions / Gaps">
+      <outline text="Course pricing for 5-week MBR?"/>
+      <outline text="Conversion rate: course → paid subscription?"/>
+      <outline text="Current subscriber counts per tier?"/>
+      <outline text="Paid advertising budget for January?"/>
+      <outline text="2025 retreat dates and pricing?"/>
+    </outline>
+  </body>
+</opml>

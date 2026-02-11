@@ -1,0 +1,113 @@
+[
+ {
+    "created_at" : "2026-02-02T01:02:43Z",
+    "modified_longitude" : 0.011971933887974382,
+    "content" : "\"I don't have a GPU\" is officially over. VS Code now connects directly to Google Colab. → You get a free T4 GPU inside your editor. → Takes 2 minutes to set up. Their compute.",
+    "created_longitude" : 0.011971933887974382,
+    "modified_latitude" : 51.398290487491963,
+    "folder" : 0,
+    "uuid" : "5F820161-B3C2-4840-91E2-6355CC6D34D4"
+  },
+  {
+    "content" : "I told claude code: 1. Install the remotion skill 2. Research my latest product 3. Make 10 cool demos 4. I watched them & said make 10 similar to the one I liked the most 5. Add music Done",
+    "modified_longitude" : 0.011971933887974382,
+    "created_longitude" : 0.011971933887974382,
+    "languageGrammar" : "Markdown",
+    "modified_at" : "2026-02-02T01:00:36Z",
+    "modified_latitude" : 51.398290487491963,
+    "created_at" : "2026-02-02T01:00:29Z",
+    "accessed_at" : "2026-02-02T01:00:29Z",
+    "tags" : [
+      "research"
+    ],
+    "folder" : 0,
+    "uuid" : "B381918C-1502-4156-B85E-CD82A4DBF555",
+    "flagged" : false,
+    "created_latitude" : 51.398290487491963
+  },
+  {
+    "accessed_at" : "2026-02-02T01:00:14Z",
+    "content" : "We're turning Todos into Tasks in Claude Code\n\nToday, we're upgrading Todos in Claude Code to Tasks. Tasks are a new primitive that help Claude Code track and complete more complicated projects and collaborate on them across multiple sessions or subagents.\n\nAs model capabilities grow, one of the most important things we can do is \"unhobble\" Claude and allow it to use its new capabilities effectively. Compared to previous models, Opus 4.5 is able to run autonomously for longer and keep track of its state better. We found that the TodoWrite Tool was no longer necessary because Claude already knew what it needed to do for smaller tasks.\n\nAt the same time, we found ourselves using Claude Code to complete longer projects, sometimes across multiple subagents, context windows or sessions. But projects are more complex, tasks have dependencies and blockers and require coordination when using it across sessions.\n\nIt was clear we needed to evolve Todos to help Claude work on longer projects. This need was also emerging in the community and we took inspiration from projects like Beads by Steve Yegge.\n\nTasks are our new abstraction for coordinating many pieces of work across projects, Claude can create Tasks with dependencies on each other that are stored in the metadata, which mirrors more how projects work. Additionally, Tasks are stored in the file system so that multiple subagents or sessions can collaborate on them. When one session updates a Task, that is broadcasted to all sessions currently working on the same Task List.\n\nYou can ask Claude to create tasks right now, it's especially useful when creating when spinning up subagents. Tasks are stored in ~\/.claude\/tasks, you can use this to build additional utilities on top of tasks as well.\n\nTo make sessions collaborate on a single Task List, you can set the TaskList as an environment variable and start Claude like so:\n\nCLAUDE_CODE_TASK_LIST_ID=groceries claude\n\nThis also works for claude -p and the AgentSDK.\n\nTasks are a key building block for allowing Claude to build more complex projects. We're looking forward to seeing how you use it.",
+    "created_longitude" : 0.011971933887974382,
+    "modified_at" : "2026-02-02T01:00:21Z",
+    "created_at" : "2026-02-02T01:00:14Z",
+    "folder" : 0,
+    "modified_latitude" : 51.398290487491963,
+    "languageGrammar" : "Markdown",
+    "created_latitude" : 51.398290487491963,
+    "tags" : [
+      "research"
+    ],
+    "uuid" : "5BEFE0B1-5C73-4018-AD0E-6F85AE400AF0",
+    "flagged" : false,
+    "modified_longitude" : 0.011971933887974382
+  },
+  {
+    "created_latitude" : 51.398290487491963,
+    "languageGrammar" : "Markdown",
+    "created_longitude" : 0.011971933887974382,
+    "modified_longitude" : 0.011971933887974382,
+    "uuid" : "4D8637D8-C24C-4E80-90B0-0B27C9286C00",
+    "accessed_at" : "2026-02-02T00:59:14Z",
+    "created_at" : "2026-02-02T00:59:14Z",
+    "content" : "We just built something I've never seen anyone build before. Kai Krause just sent this to me today. I've watched it 50 times. I keep sending it to people and watching their faces. You talk to your computer. It takes over. Opens Slack. Finds the person. Sends the message. You don't click anything. You don't type anything. You don't touch anything. Your voice just...controls your entire machine. Every app. Every window. Everything. This isn't a demo. This isn't a concept video. This is real. Running on our computers right now. When I was a kid I watched Tony Stark talk to Jarvis and thought \"that's the future.\" I think we might have actually built it. We still have a long way to go. But this moment feels like something. The entire world thinks AI is about typing better prompts. We want to make the keyboard obsolete. More soon. -- Written with Speechify Voice Typing\n\nhttps:\/\/x.com\/cliffweitzman\/status\/2014097953640575425?s=12\n\n",
+    "folder" : 0,
+    "modified_latitude" : 51.398290487491963,
+    "flagged" : false,
+    "modified_at" : "2026-02-02T00:59:53Z",
+    "tags" : [
+      "research"
+    ]
+  },
+  {
+    "created_latitude" : 51.398290487491963,
+    "accessed_at" : "2026-02-02T00:59:09Z",
+    "modified_longitude" : 0.011971933887974382,
+    "flagged" : false,
+    "content" : "NVIDIA just removed one of the biggest friction points in Voice AI. PersonaPlex-7B is an open-source, full-duplex conversational model. Free, open source (MIT), with open model weights on \n\n[@huggingface](https:\/\/x.com\/huggingface)\n\n![🤗](https:\/\/abs-0.twimg.com\/emoji\/v2\/svg\/1f917.svg) Links to repo and weights in ![🧵](https:\/\/abs-0.twimg.com\/emoji\/v2\/svg\/1f9f5.svg)↓ The traditional ASR → LLM → TTS pipeline forces rigid turn-taking. It's efficient, but it never feels natural. PersonaPlex-7B changes that. This \n\n[@nvidia](https:\/\/x.com\/nvidia)\n\nmodel can listen and speak at the same time. It runs directly on continuous audio tokens with a dual-stream transformer, generating text and audio in parallel instead of passing control between components. That unlocks: → instant back-channel responses → interruptions that feel human → real conversational rhythm Persona control is fully zero-shot! If you're building low-latency assistants or support agents, this is a big step forward ![🔥](https:\/\/abs-0.twimg.com\/emoji\/v2\/svg\/1f525.svg)",
+    "created_at" : "2026-02-02T00:59:09Z",
+    "modified_at" : "2026-02-02T00:59:14Z",
+    "modified_latitude" : 51.398290487491963,
+    "languageGrammar" : "Markdown",
+    "uuid" : "0CA30FC0-82B8-45F6-9C42-9BB28929C441",
+    "tags" : [
+      "research"
+    ],
+    "folder" : 0,
+    "created_longitude" : 0.011971933887974382
+  },
+  {
+    "modified_latitude" : 51.398290487491963,
+    "modified_at" : "2026-02-02T00:58:51Z",
+    "modified_longitude" : 0.011971933887974382,
+    "created_longitude" : 0.011971933887974382,
+    "folder" : 0,
+    "flagged" : false,
+    "uuid" : "5BCF1CDB-CEFE-42B6-A64C-FF47196B65F0",
+    "accessed_at" : "2026-02-02T00:58:36Z",
+    "languageGrammar" : "Markdown",
+    "created_at" : "2026-02-02T00:58:36Z",
+    "content" : "Goose - Jack\n\nhttps:\/\/venturebeat.com\/infrastructure\/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+    "created_latitude" : 51.398290487491963,
+    "tags" : [
+      "research"
+    ]
+  },
+  {
+    "content" : "How I'd make $10k with Claude's new Remotion skill (No coding required)\\]\n\nhttps:\/\/x.com\/priymrj\/status\/2014276639694487725?s=12",
+    "created_longitude" : 0.011971933887974382,
+    "uuid" : "52ABAC77-AA07-46E3-8AA8-74AD894E3E46",
+    "modified_at" : "2026-02-02T00:58:13Z",
+    "created_latitude" : 51.398290487491963,
+    "modified_latitude" : 51.398290487491963,
+    "flagged" : false,
+    "languageGrammar" : "Markdown",
+    "folder" : 0,
+    "created_at" : "2026-02-02T00:57:40Z",
+    "modified_longitude" : 0.011971933887974382,
+    "accessed_at" : "2026-02-02T00:57:40Z",
+    "tags" : [
+      "research"
+    ]
+  }
+]

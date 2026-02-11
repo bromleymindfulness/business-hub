@@ -1,0 +1,4740 @@
+1
+00:00:00,160 --> 00:00:01,439
+Sarveves, you're one of my favorite
+
+2
+00:00:01,439 --> 00:00:03,120
+SEOs. We are talking about Claude today
+
+3
+00:00:03,120 --> 00:00:04,719
+and everybody in search engine
+
+4
+00:00:04,719 --> 00:00:07,599
+optimization marketing tech on the
+
+5
+00:00:07,599 --> 00:00:09,839
+world. No, but but really like it feels
+
+6
+00:00:09,839 --> 00:00:11,599
+like it feels like recently everybody
+
+7
+00:00:11,599 --> 00:00:13,759
+has been talking about Claude and you've
+
+8
+00:00:13,759 --> 00:00:16,399
+been playing around a lot with with uh
+
+9
+00:00:16,399 --> 00:00:18,960
+cloud co-work and you're going to be
+
+10
+00:00:18,960 --> 00:00:20,399
+talking about how you're using it with
+
+11
+00:00:20,399 --> 00:00:22,239
+SEO. This is going to be a very fun
+
+12
+00:00:22,239 --> 00:00:24,239
+episode. Thank you again, Sarvesh, for
+
+13
+00:00:24,239 --> 00:00:24,960
+joining.
+
+14
+00:00:24,960 --> 00:00:26,320
+>> Thank you. Thank you so much for having
+
+15
+00:00:26,320 --> 00:00:29,039
+me, Edward. And let me start this by
+
+16
+00:00:29,039 --> 00:00:32,159
+saying that I haven't been as excited or
+
+17
+00:00:32,159 --> 00:00:35,359
+as hyped up about anything recently than
+
+18
+00:00:35,359 --> 00:00:38,479
+I am about Cloud Co cuz it's so magical.
+
+19
+00:00:38,479 --> 00:00:40,799
+I mean, and I'll show you it in a bit.
+
+20
+00:00:40,799 --> 00:00:42,960
+It It's just crazy.
+
+21
+00:00:42,960 --> 00:00:44,320
+>> Yeah. And you're going to be for people
+
+22
+00:00:44,320 --> 00:00:45,920
+if for people who are listening on
+
+23
+00:00:45,920 --> 00:00:48,799
+Spotify Apple podcast Sarvesh will be
+
+24
+00:00:48,799 --> 00:00:51,600
+sharing like everything on his screen in
+
+25
+00:00:51,600 --> 00:00:54,159
+uh in a little bit. So he'll we'll we're
+
+26
+00:00:54,159 --> 00:00:55,600
+going to try do our best to explain it
+
+27
+00:00:55,600 --> 00:00:58,079
+over audio, but YouTube is going to be
+
+28
+00:00:58,079 --> 00:01:00,399
+the real experience for this one.
+
+29
+00:01:00,399 --> 00:01:02,079
+>> Yeah. Watch it on YouTube more than
+
+30
+00:01:02,079 --> 00:01:02,878
+anything.
+
+31
+00:01:02,878 --> 00:01:03,920
+>> Yeah.
+
+32
+00:01:03,920 --> 00:01:06,640
+>> So why are you so excited?
+
+33
+00:01:06,640 --> 00:01:09,438
+>> So Claude a few tools Claude has
+
+34
+00:01:09,438 --> 00:01:11,280
+recently revealed which is Claude Code,
+
+35
+00:01:11,280 --> 00:01:13,840
+Claude Co-work and then there's that uh
+
+36
+00:01:13,840 --> 00:01:17,200
+that claude bot thing. The main
+
+37
+00:01:17,200 --> 00:01:19,680
+difference is I I have not used cloud
+
+38
+00:01:19,680 --> 00:01:21,759
+code a lot but cloud code is more for
+
+39
+00:01:21,759 --> 00:01:23,599
+developers who are trying to code and
+
+40
+00:01:23,599 --> 00:01:26,640
+write code stuff more like lovable.
+
+41
+00:01:26,640 --> 00:01:30,159
+Claude co-work is basically an 24/7
+
+42
+00:01:30,159 --> 00:01:33,840
+assistant with you on your PC that can
+
+43
+00:01:33,840 --> 00:01:36,879
+do things for you. So, so far Chad, GPT,
+
+44
+00:01:36,879 --> 00:01:40,000
+Gemini, Claude, anyone you used to do
+
+45
+00:01:40,000 --> 00:01:42,078
+like 50% of the work you have to, for
+
+46
+00:01:42,078 --> 00:01:43,359
+example, if you have to do keyword
+
+47
+00:01:43,359 --> 00:01:45,280
+research, you have to extract that data
+
+48
+00:01:45,280 --> 00:01:48,159
+from Hrefs, upload into them, and then
+
+49
+00:01:48,159 --> 00:01:50,719
+it does something for you. With this,
+
+50
+00:01:50,719 --> 00:01:52,640
+you just basically tell it go do this
+
+51
+00:01:52,640 --> 00:01:54,399
+for me and it will actually do that for
+
+52
+00:01:54,399 --> 00:01:57,280
+you. So that is where it just makes it
+
+53
+00:01:57,280 --> 00:01:59,438
+so so magical for especially for people
+
+54
+00:01:59,438 --> 00:02:01,840
+who do not know like for business owners
+
+55
+00:02:01,840 --> 00:02:04,239
+who do not have like SEO assistance with
+
+56
+00:02:04,239 --> 00:02:06,478
+them and they they just want but still
+
+57
+00:02:06,478 --> 00:02:08,080
+want to get it done.
+
+58
+00:02:08,080 --> 00:02:11,038
+>> So I put together all of these use cases
+
+59
+00:02:11,038 --> 00:02:15,840
+that I've used it for and just crazy. So
+
+60
+00:02:15,840 --> 00:02:16,400
+>> yes.
+
+61
+00:02:16,400 --> 00:02:16,878
+>> Yeah, there
+
+62
+00:02:16,878 --> 00:02:18,318
+>> is it is it more readable now?
+
+63
+00:02:18,318 --> 00:02:20,560
+>> Yeah, that's good. That's good.
+
+64
+00:02:20,560 --> 00:02:24,560
+>> Right. Uh so first I'll just quickly run
+
+65
+00:02:24,560 --> 00:02:26,878
+you through what this particular prompt
+
+66
+00:02:26,878 --> 00:02:29,680
+is going to do. So one one major problem
+
+67
+00:02:29,680 --> 00:02:32,400
+that most business owners have is they
+
+68
+00:02:32,400 --> 00:02:34,800
+they know their Google business profile
+
+69
+00:02:34,800 --> 00:02:36,959
+is not fully optimized yet but they
+
+70
+00:02:36,959 --> 00:02:38,719
+don't know exactly okay what do I do for
+
+71
+00:02:38,719 --> 00:02:42,000
+that? This is going to make it so so
+
+72
+00:02:42,000 --> 00:02:45,120
+simple that uh it's it's magical at that
+
+73
+00:02:45,120 --> 00:02:47,919
+point. So what the prompt basically does
+
+74
+00:02:47,919 --> 00:02:49,759
+is and by the way all of these prompts
+
+75
+00:02:49,759 --> 00:02:52,159
+I've also used AI to give it a very
+
+76
+00:02:52,159 --> 00:02:54,560
+detailed prompt. So it's AI working for
+
+77
+00:02:54,560 --> 00:02:56,639
+AI at the moment.
+
+78
+00:02:56,639 --> 00:02:58,560
+>> Working for Yeah. Yeah. For sure. But I
+
+79
+00:02:58,560 --> 00:03:00,159
+mean I think everyone does that.
+
+80
+00:03:00,159 --> 00:03:03,360
+>> AI AI writes better prompts than humans.
+
+81
+00:03:03,360 --> 00:03:05,280
+>> True. 100%.
+
+82
+00:03:05,280 --> 00:03:07,840
+>> Yeah. So let me show you actually uh
+
+83
+00:03:07,840 --> 00:03:10,239
+what we are doing here is I've
+
+84
+00:03:10,239 --> 00:03:13,120
+instructed claude co that you open crow
+
+85
+00:03:13,120 --> 00:03:16,000
+you go to google maps and for example
+
+86
+00:03:16,000 --> 00:03:18,000
+for plumbers New York you have to do all
+
+87
+00:03:18,000 --> 00:03:21,759
+of these research. So you can just input
+
+88
+00:03:21,759 --> 00:03:24,318
+any keyword for that matter. What it is
+
+89
+00:03:24,318 --> 00:03:26,959
+primarily going to do is it will uh scan
+
+90
+00:03:26,959 --> 00:03:29,280
+the Google maps listing, list the top
+
+91
+00:03:29,280 --> 00:03:31,120
+five competitors and it will label them
+
+92
+00:03:31,120 --> 00:03:33,519
+as their competitor and then for each
+
+93
+00:03:33,519 --> 00:03:36,158
+competitor it will collect a lot of data
+
+94
+00:03:36,158 --> 00:03:39,439
+and then it will also present you with
+
+95
+00:03:39,439 --> 00:03:41,759
+exact findings and things that you need
+
+96
+00:03:41,759 --> 00:03:43,598
+to do for your business. So instead of
+
+97
+00:03:43,598 --> 00:03:45,519
+me going into the prompt, let's actually
+
+98
+00:03:45,519 --> 00:03:47,680
+actually see an output. What I have done
+
+99
+00:03:47,680 --> 00:03:49,439
+is I've actually done all of these tasks
+
+100
+00:03:49,439 --> 00:03:51,039
+right before the call. So it does not
+
+101
+00:03:51,039 --> 00:03:52,799
+take a lot of time in actually doing it
+
+102
+00:03:52,799 --> 00:03:54,799
+because it does take like 10 15 minutes
+
+103
+00:03:54,799 --> 00:03:56,878
+depending on how long the prompt is or
+
+104
+00:03:56,878 --> 00:03:59,438
+how much sometimes it could also be done
+
+105
+00:03:59,438 --> 00:04:01,438
+in like 2 minutes depending like I said
+
+106
+00:04:01,438 --> 00:04:04,080
+depending on how long the prompt is. So
+
+107
+00:04:04,080 --> 00:04:06,479
+you can see how it has worked. So it has
+
+108
+00:04:06,479 --> 00:04:09,039
+it started with opening a Google uh map
+
+109
+00:04:09,039 --> 00:04:13,039
+uh tab in Chrome then did all of the
+
+110
+00:04:13,039 --> 00:04:15,280
+stuff that is there. Now let's actually
+
+111
+00:04:15,280 --> 00:04:17,279
+see the final output that it has come up
+
+112
+00:04:17,279 --> 00:04:20,319
+with and how useful it is this. So for
+
+113
+00:04:20,319 --> 00:04:22,478
+lo for plumbers New York, it has put
+
+114
+00:04:22,478 --> 00:04:24,240
+together a very competitive analysis
+
+115
+00:04:24,240 --> 00:04:26,879
+report. These were the the top five
+
+116
+00:04:26,879 --> 00:04:29,279
+sites that it found and what and it
+
+117
+00:04:29,279 --> 00:04:31,199
+found out what what the primary category
+
+118
+00:04:31,199 --> 00:04:33,759
+is for them. So one major issue that
+
+119
+00:04:33,759 --> 00:04:35,839
+most uh local business owners have is
+
+120
+00:04:35,839 --> 00:04:38,079
+okay, what should be my category? If I'm
+
+121
+00:04:38,079 --> 00:04:40,399
+uh if I'm doing five different services,
+
+122
+00:04:40,399 --> 00:04:42,160
+what should be my primary category if I
+
+123
+00:04:42,160 --> 00:04:45,120
+want to rank uh more as a plumber? This
+
+124
+00:04:45,120 --> 00:04:46,959
+just gives you that data that all of
+
+125
+00:04:46,959 --> 00:04:48,720
+your top five ranking competitors have
+
+126
+00:04:48,720 --> 00:04:52,000
+plumbumber category. Then it also does
+
+127
+00:04:52,000 --> 00:04:54,319
+uh business identity signal. So it is
+
+128
+00:04:54,319 --> 00:04:56,959
+looking at whether your competitors have
+
+129
+00:04:56,959 --> 00:04:58,959
+keyword in their business name. If so,
+
+130
+00:04:58,959 --> 00:05:00,959
+what keyword are they using, what their
+
+131
+00:05:00,959 --> 00:05:03,759
+primary category is again. So if you are
+
+132
+00:05:03,759 --> 00:05:05,839
+going to register um let's say a new
+
+133
+00:05:05,839 --> 00:05:07,680
+business name, you know exactly that in
+
+134
+00:05:07,680 --> 00:05:09,839
+order for you to rank in this space, you
+
+135
+00:05:09,839 --> 00:05:11,199
+need to have that keyword in the
+
+136
+00:05:11,199 --> 00:05:14,000
+business name. Now all of this obviously
+
+137
+00:05:14,000 --> 00:05:17,199
+just till here for for a human to go out
+
+138
+00:05:17,199 --> 00:05:18,800
+extract all of the primary categories
+
+139
+00:05:18,800 --> 00:05:21,680
+for top five competitors uh analyze if
+
+140
+00:05:21,680 --> 00:05:23,120
+if they're using a keyword this would
+
+141
+00:05:23,120 --> 00:05:26,399
+take like 15 20 30 minutes to just
+
+142
+00:05:26,399 --> 00:05:28,079
+compile all of that data and come back
+
+143
+00:05:28,079 --> 00:05:30,399
+to all of this was done in few seconds
+
+144
+00:05:30,399 --> 00:05:34,160
+by Lord Goa. Next is it is looking at
+
+145
+00:05:34,160 --> 00:05:36,319
+okay where exactly the business is and
+
+146
+00:05:36,319 --> 00:05:38,478
+what are their opening hours as well
+
+147
+00:05:38,478 --> 00:05:40,399
+whether it's a physical or service area
+
+148
+00:05:40,399 --> 00:05:42,560
+based business. So now you have the top
+
+149
+00:05:42,560 --> 00:05:44,478
+five competitors and one thing very
+
+150
+00:05:44,478 --> 00:05:46,639
+clearly you can see is out of top five
+
+151
+00:05:46,639 --> 00:05:49,680
+top like four of them are open 24 hours.
+
+152
+00:05:49,680 --> 00:05:51,360
+So then this is again a very great
+
+153
+00:05:51,360 --> 00:05:53,279
+actionable point for you that you your
+
+154
+00:05:53,279 --> 00:05:56,000
+business also needs to be open 24/7. Uh
+
+155
+00:05:56,000 --> 00:05:57,600
+and at least it should be receiving
+
+156
+00:05:57,600 --> 00:05:59,918
+calls for 24 hours if you want to rank
+
+157
+00:05:59,918 --> 00:06:02,560
+in that Google business profile.
+
+158
+00:06:02,560 --> 00:06:04,639
+Next this is again a very magical thing
+
+159
+00:06:04,639 --> 00:06:07,600
+is it is going to just extract all of
+
+160
+00:06:07,600 --> 00:06:09,120
+the reviews that there are. What is the
+
+161
+00:06:09,120 --> 00:06:10,800
+total number of reviews? What is their
+
+162
+00:06:10,800 --> 00:06:13,038
+average rating? How many fivestar? How
+
+163
+00:06:13,038 --> 00:06:15,439
+many? So, and the do the review even
+
+164
+00:06:15,439 --> 00:06:17,839
+have keywords in it and if so, which
+
+165
+00:06:17,839 --> 00:06:20,560
+keywords are being mentioned a lot. Now,
+
+166
+00:06:20,560 --> 00:06:22,478
+just to extract and actually compile
+
+167
+00:06:22,478 --> 00:06:24,478
+this data for human could be multiple
+
+168
+00:06:24,478 --> 00:06:26,720
+hours of work, right? Or you have to
+
+169
+00:06:26,720 --> 00:06:29,279
+manually ex use any sort of extracting
+
+170
+00:06:29,279 --> 00:06:31,918
+tool and then extract those uh those
+
+171
+00:06:31,918 --> 00:06:35,038
+GBPs, reviews and and lot of work which
+
+172
+00:06:35,038 --> 00:06:36,959
+just got done with one prompt by claude
+
+173
+00:06:36,959 --> 00:06:40,478
+co-work on its own. After doing all of
+
+174
+00:06:40,478 --> 00:06:44,478
+this, it is also looking at how complete
+
+175
+00:06:44,478 --> 00:06:46,560
+their profile is. So it's looking at
+
+176
+00:06:46,560 --> 00:06:50,000
+whether do they have a description, what
+
+177
+00:06:50,000 --> 00:06:51,600
+have they filled all the services, what
+
+178
+00:06:51,600 --> 00:06:53,839
+are their notable services, products, do
+
+179
+00:06:53,839 --> 00:06:55,918
+they even have a book online button. So
+
+180
+00:06:55,918 --> 00:06:58,879
+you get all of that data. Then it also
+
+181
+00:06:58,879 --> 00:07:01,918
+goes out and and extracts all of their
+
+182
+00:07:01,918 --> 00:07:04,079
+photos to see when did they upload the
+
+183
+00:07:04,079 --> 00:07:06,560
+last photo, what kind of photo was it,
+
+184
+00:07:06,560 --> 00:07:08,560
+do they also have videos? All of this
+
+185
+00:07:08,560 --> 00:07:10,560
+data is presented to you in this table
+
+186
+00:07:10,560 --> 00:07:12,079
+format. Next,
+
+187
+00:07:12,079 --> 00:07:13,519
+>> this method of marketing is so
+
+188
+00:07:13,519 --> 00:07:15,199
+effective, I had to make sure it wasn't
+
+189
+00:07:15,199 --> 00:07:17,038
+against Google's rules before I kept
+
+190
+00:07:17,038 --> 00:07:19,519
+doing it. It's a form of SEO I call
+
+191
+00:07:19,519 --> 00:07:22,079
+compact keywords. Whereas most SEO
+
+192
+00:07:22,079 --> 00:07:24,240
+focuses on putting up articles to answer
+
+193
+00:07:24,240 --> 00:07:26,478
+questions, how, what, when. Compact
+
+194
+00:07:26,478 --> 00:07:28,560
+keywords focuses on putting up dozens of
+
+195
+00:07:28,560 --> 00:07:30,959
+pages that sell to searchers who are
+
+196
+00:07:30,959 --> 00:07:33,598
+actually looking to buy. These pages
+
+197
+00:07:33,598 --> 00:07:35,680
+rank on Google and convert so much
+
+198
+00:07:35,680 --> 00:07:37,199
+better than normal that when I
+
+199
+00:07:37,199 --> 00:07:39,120
+discovered this years ago, I couldn't
+
+200
+00:07:39,120 --> 00:07:41,120
+believe this was allowed. It's less
+
+201
+00:07:41,120 --> 00:07:43,519
+work, too. The average Compact Keywords
+
+202
+00:07:43,519 --> 00:07:47,439
+page is only 415 words. Compact Keywords
+
+203
+00:07:47,439 --> 00:07:50,000
+is a 13-hour deep course on getting
+
+204
+00:07:50,000 --> 00:07:52,560
+sales with SEO. A customer recently
+
+205
+00:07:52,560 --> 00:07:54,959
+said, "Each lesson is dense with
+
+206
+00:07:54,959 --> 00:07:57,120
+information. You're giving years worth
+
+207
+00:07:57,120 --> 00:08:00,000
+of experience boiled down into 15 to 30
+
+208
+00:08:00,000 --> 00:08:02,478
+minute lessons with no filler or fluff.
+
+209
+00:08:02,478 --> 00:08:04,160
+I feel like I'm gaining a new
+
+210
+00:08:04,160 --> 00:08:06,478
+superpower. Compact Keywords is about
+
+211
+00:08:06,478 --> 00:08:08,478
+setting up an SEO funnel that brings you
+
+212
+00:08:08,478 --> 00:08:11,598
+sales for years and years and years. It
+
+213
+00:08:11,598 --> 00:08:13,759
+works with AI. It's less work than
+
+214
+00:08:13,759 --> 00:08:16,879
+traditional SEO and it makes way more
+
+215
+00:08:16,879 --> 00:08:18,720
+money. You can get it now at
+
+216
+00:08:18,720 --> 00:08:20,639
+compactkeywords.com.
+
+217
+00:08:20,639 --> 00:08:22,079
+Back to the podcast.
+
+218
+00:08:22,079 --> 00:08:24,959
+>> Again, this is great is engagement. It
+
+219
+00:08:24,959 --> 00:08:27,038
+is showing that are you are all of those
+
+220
+00:08:27,038 --> 00:08:29,918
+your competitors posting Google profile
+
+221
+00:08:29,918 --> 00:08:32,639
+post. when was the last post done? What
+
+222
+00:08:32,639 --> 00:08:34,879
+was the post about? Do they have Q&A? Do
+
+223
+00:08:34,879 --> 00:08:37,440
+they have messaging? All of that data is
+
+224
+00:08:37,440 --> 00:08:40,879
+again uh put it in here. Then trust and
+
+225
+00:08:40,879 --> 00:08:42,639
+authority signals is now this is
+
+226
+00:08:42,639 --> 00:08:44,799
+something where someone like uh an
+
+227
+00:08:44,799 --> 00:08:46,799
+experienced SEO will be able to get that
+
+228
+00:08:46,799 --> 00:08:48,320
+okay what are some extra things that
+
+229
+00:08:48,320 --> 00:08:50,240
+they're doing. For example, this
+
+230
+00:08:50,240 --> 00:08:53,600
+business is LGBTQ friendly. Uh the other
+
+231
+00:08:53,600 --> 00:08:56,000
+ones are not. So if I were doing a a
+
+232
+00:08:56,000 --> 00:08:57,679
+plumbing business and I wanted to rank,
+
+233
+00:08:57,679 --> 00:09:00,240
+I definitely have this uh added to my
+
+234
+00:09:00,240 --> 00:09:02,559
+Google business profile that I'm LGBTQ
+
+235
+00:09:02,559 --> 00:09:05,759
+friendly. Now after getting all of this
+
+236
+00:09:05,759 --> 00:09:08,799
+data, what we are asking Claude Kak to
+
+237
+00:09:08,799 --> 00:09:11,679
+do is recognize the pattern among who
+
+238
+00:09:11,679 --> 00:09:14,399
+are ranking and so this will give us a a
+
+239
+00:09:14,399 --> 00:09:16,879
+good insight into why they are ranking.
+
+240
+00:09:16,879 --> 00:09:19,919
+So now it is uh actually it's two
+
+241
+00:09:19,919 --> 00:09:21,839
+things. So here it is it has done the
+
+242
+00:09:21,839 --> 00:09:23,679
+full pattern recognition that all use
+
+243
+00:09:23,679 --> 00:09:26,320
+plumber as primary category. So if if I
+
+244
+00:09:26,320 --> 00:09:27,919
+want to rank as a plumber I'll also have
+
+245
+00:09:27,919 --> 00:09:29,759
+to use primary category as plumber. I
+
+246
+00:09:29,759 --> 00:09:32,080
+cannot use any other primary category.
+
+247
+00:09:32,080 --> 00:09:33,839
+Number one has the most extensive
+
+248
+00:09:33,839 --> 00:09:35,919
+secondary category coverage. This is
+
+249
+00:09:35,919 --> 00:09:37,759
+also one thing that the the business
+
+250
+00:09:37,759 --> 00:09:39,839
+that is ranking number one they're using
+
+251
+00:09:39,839 --> 00:09:43,440
+eight different um secondary categories.
+
+252
+00:09:43,440 --> 00:09:45,039
+So again I don't want to just read
+
+253
+00:09:45,039 --> 00:09:46,720
+through everything but it is just going
+
+254
+00:09:46,720 --> 00:09:49,440
+into so much details of everything and
+
+255
+00:09:49,440 --> 00:09:51,839
+then it actually creates a ranking
+
+256
+00:09:51,839 --> 00:09:54,639
+factor hypothesis just for this niche.
+
+257
+00:09:54,639 --> 00:09:56,159
+So there's a difference between if you
+
+258
+00:09:56,159 --> 00:09:59,200
+just ask Chad GPT or Gemini that okay
+
+259
+00:09:59,200 --> 00:10:00,720
+what are the top five ranking factors
+
+260
+00:10:00,720 --> 00:10:03,519
+for local SEO the list that it would
+
+261
+00:10:03,519 --> 00:10:05,120
+give versus the list that has actually
+
+262
+00:10:05,120 --> 00:10:06,958
+came out here could be very different
+
+263
+00:10:06,958 --> 00:10:08,958
+because this is actually looking at your
+
+264
+00:10:08,958 --> 00:10:12,000
+niche actually seeing what what is
+
+265
+00:10:12,000 --> 00:10:13,600
+making those Google business profiles
+
+266
+00:10:13,600 --> 00:10:16,240
+rank for this particular keyword. So now
+
+267
+00:10:16,240 --> 00:10:18,399
+you know exactly okay I need to have
+
+268
+00:10:18,399 --> 00:10:20,320
+review plus authority and one more thing
+
+269
+00:10:20,320 --> 00:10:22,559
+we are seeing is RR plumbing has
+
+270
+00:10:22,559 --> 00:10:24,240
+significantly more reviews than the
+
+271
+00:10:24,240 --> 00:10:26,879
+others. So you need you know that okay
+
+272
+00:10:26,879 --> 00:10:28,799
+in the next year or two I need to catch
+
+273
+00:10:28,799 --> 00:10:31,120
+up with them if you want to dominate
+
+274
+00:10:31,120 --> 00:10:34,078
+then keyword relevancy in name is also
+
+275
+00:10:34,078 --> 00:10:36,078
+very very important that they have NYC
+
+276
+00:10:36,078 --> 00:10:38,399
+or Manhattan in the keyword category
+
+277
+00:10:38,399 --> 00:10:40,399
+relevance is also important and activity
+
+278
+00:10:40,399 --> 00:10:42,399
+and freshness is also very important. So
+
+279
+00:10:42,399 --> 00:10:44,159
+it's saying 1 to four have recent Google
+
+280
+00:10:44,159 --> 00:10:47,120
+post within days or even hours. So uh
+
+281
+00:10:47,120 --> 00:10:49,278
+and owner response to review visible on
+
+282
+00:10:49,278 --> 00:10:51,679
+top performance photo recency is also 9
+
+283
+00:10:51,679 --> 00:10:54,639
+days for number one. So it exactly tells
+
+284
+00:10:54,639 --> 00:10:57,440
+you what you need to do now that now it
+
+285
+00:10:57,440 --> 00:10:58,958
+has done all of this and now it is
+
+286
+00:10:58,958 --> 00:11:00,799
+waiting for the next
+
+287
+00:11:00,799 --> 00:11:02,480
+>> before we go to the next instruction.
+
+288
+00:11:02,480 --> 00:11:04,958
+Can you share your prompt for for how
+
+289
+00:11:04,958 --> 00:11:06,720
+you got all of that? I think a lot of
+
+290
+00:11:06,720 --> 00:11:08,320
+people will want to see the prompt that
+
+291
+00:11:08,320 --> 00:11:09,679
+you used.
+
+292
+00:11:09,679 --> 00:11:11,519
+>> Yeah, absolutely. So it's this prompt
+
+293
+00:11:11,519 --> 00:11:11,919
+and
+
+294
+00:11:11,919 --> 00:11:12,320
+>> Okay.
+
+295
+00:11:12,320 --> 00:11:14,320
+>> Yeah. Yeah. It's it's a very long prompt
+
+296
+00:11:14,320 --> 00:11:16,240
+for like two three days. I I'll send
+
+297
+00:11:16,240 --> 00:11:18,159
+this I'll send this across to you and
+
+298
+00:11:18,159 --> 00:11:19,278
+you can just copy paste.
+
+299
+00:11:19,278 --> 00:11:21,200
+>> Yeah. If you have if you can give if you
+
+300
+00:11:21,200 --> 00:11:23,440
+can give a a link for the for the doc
+
+301
+00:11:23,440 --> 00:11:25,440
+and just have it open. Yeah. We'll put
+
+302
+00:11:25,440 --> 00:11:25,919
+that in the
+
+303
+00:11:25,919 --> 00:11:27,200
+>> And this is just one prompt by the way.
+
+304
+00:11:27,200 --> 00:11:28,559
+I have like five more.
+
+305
+00:11:28,559 --> 00:11:28,958
+>> Oh yeah.
+
+306
+00:11:28,958 --> 00:11:29,759
+>> Really good ones.
+
+307
+00:11:29,759 --> 00:11:31,679
+>> Great. Great.
+
+308
+00:11:31,679 --> 00:11:34,559
+>> So now now you have a very good baseline
+
+309
+00:11:34,559 --> 00:11:36,480
+setup for you that
+
+310
+00:11:36,480 --> 00:11:38,799
+>> Let me ask you this. How? So how how um
+
+311
+00:11:38,799 --> 00:11:41,360
+cuz sometimes you know so can you scroll
+
+312
+00:11:41,360 --> 00:11:43,039
+up a little bit?
+
+313
+00:11:43,039 --> 00:11:43,440
+>> Yeah.
+
+314
+00:11:43,440 --> 00:11:45,278
+>> So it says it says ranking factor
+
+315
+00:11:45,278 --> 00:11:46,879
+hypothesis.
+
+316
+00:11:46,879 --> 00:11:48,320
+Um
+
+317
+00:11:48,320 --> 00:11:51,039
+>> well sometimes sometimes correlation is
+
+318
+00:11:51,039 --> 00:11:54,078
+not causation. So my question is how
+
+319
+00:11:54,078 --> 00:11:57,200
+would you rate these uh these ranking
+
+320
+00:11:57,200 --> 00:12:00,159
+factor hypotheses?
+
+321
+00:12:00,159 --> 00:12:02,879
+Like what do you think of the of of its
+
+322
+00:12:02,879 --> 00:12:05,919
+thoughts? Freshness.
+
+323
+00:12:05,919 --> 00:12:08,559
+Well, category relevance very it's yeah
+
+324
+00:12:08,559 --> 00:12:09,360
+it's very accurate
+
+325
+00:12:09,360 --> 00:12:11,919
+>> and review is very important
+
+326
+00:12:11,919 --> 00:12:15,120
+>> right so this is very accurate this is
+
+327
+00:12:15,120 --> 00:12:17,600
+very accurate this is very accurate now
+
+328
+00:12:17,600 --> 00:12:20,320
+number two and five is I would probably
+
+329
+00:12:20,320 --> 00:12:22,639
+switch them around but why it has kept
+
+330
+00:12:22,639 --> 00:12:25,039
+this as number two it has also given its
+
+331
+00:12:25,039 --> 00:12:26,958
+uh reasoning here I think above I was
+
+332
+00:12:26,958 --> 00:12:29,919
+reading it before uh it was saying that
+
+333
+00:12:29,919 --> 00:12:32,000
+basically I'll just explain to you is
+
+334
+00:12:32,000 --> 00:12:37,039
+the number two ranking uh one has less
+
+335
+00:12:37,039 --> 00:12:39,679
+reviews than the number three one. So it
+
+336
+00:12:39,679 --> 00:12:42,639
+was very apparent for it that because it
+
+337
+00:12:42,639 --> 00:12:44,799
+was in that location the number two one
+
+338
+00:12:44,799 --> 00:12:46,480
+it is it was being ranked number two by
+
+339
+00:12:46,480 --> 00:12:49,360
+Google. But yes with anything AI take it
+
+340
+00:12:49,360 --> 00:12:51,360
+with a grain of salt. But it's a great
+
+341
+00:12:51,360 --> 00:12:53,839
+great starting point. So for any human
+
+342
+00:12:53,839 --> 00:12:56,799
+to put this together even at our agency
+
+343
+00:12:56,799 --> 00:12:58,958
+it to take probably one one day one full
+
+344
+00:12:58,958 --> 00:13:01,600
+day to do this long analysis and come up
+
+345
+00:13:01,600 --> 00:13:03,679
+with anything at all which just took
+
+346
+00:13:03,679 --> 00:13:07,039
+like 10 minutes and and maybe few cents
+
+347
+00:13:07,039 --> 00:13:08,879
+uh to to come up with everything.
+
+348
+00:13:08,879 --> 00:13:10,799
+>> Yeah.
+
+349
+00:13:10,799 --> 00:13:11,679
+>> Amazing.
+
+350
+00:13:11,679 --> 00:13:15,200
+>> And that is why I'm so uh excited and
+
+351
+00:13:15,200 --> 00:13:17,278
+when you see it doing stuff it's also
+
+352
+00:13:17,278 --> 00:13:19,600
+magical. So I I have basically loaded
+
+353
+00:13:19,600 --> 00:13:22,480
+most of it but I'll also maybe do a live
+
+354
+00:13:22,480 --> 00:13:24,799
+one and and and show the audience here.
+
+355
+00:13:24,799 --> 00:13:27,360
+Now next thing is
+
+356
+00:13:27,360 --> 00:13:28,078
+>> sorry go ahead.
+
+357
+00:13:28,078 --> 00:13:29,839
+>> I know I said okay.
+
+358
+00:13:29,839 --> 00:13:32,320
+>> Yeah. Right. And then I have put
+
+359
+00:13:32,320 --> 00:13:35,919
+together a more detailed uh uh prompt
+
+360
+00:13:35,919 --> 00:13:38,240
+after just like a follow-up prompt is
+
+361
+00:13:38,240 --> 00:13:40,559
+I'm asking it that for this particular
+
+362
+00:13:40,559 --> 00:13:43,120
+keyword list what are the tops seven
+
+363
+00:13:43,120 --> 00:13:45,278
+ranking levers Google's rewarding for
+
+364
+00:13:45,278 --> 00:13:48,240
+this keyword and I'm also don't give me
+
+365
+00:13:48,240 --> 00:13:50,480
+like generic SEO advice it has to be
+
+366
+00:13:50,480 --> 00:13:53,440
+based only on the observed competitors
+
+367
+00:13:53,440 --> 00:13:55,839
+and rank them by impact on rankings like
+
+368
+00:13:55,839 --> 00:13:57,600
+highest to lowest. So this thing that
+
+369
+00:13:57,600 --> 00:14:00,000
+you that we are seeing that hypothesis
+
+370
+00:14:00,000 --> 00:14:01,839
+now it has actually refined it even
+
+371
+00:14:01,839 --> 00:14:05,360
+more. So now you see review volume at
+
+372
+00:14:05,360 --> 00:14:07,679
+scale is the number one factor according
+
+373
+00:14:07,679 --> 00:14:10,720
+to to this uh cloud co-work in this
+
+374
+00:14:10,720 --> 00:14:14,000
+space. Then the uh keyword in the
+
+375
+00:14:14,000 --> 00:14:15,519
+business name like we all know if you
+
+376
+00:14:15,519 --> 00:14:16,879
+have a if you have the keyword in the
+
+377
+00:14:16,879 --> 00:14:18,799
+business name that's has a massive uh
+
+378
+00:14:18,799 --> 00:14:21,440
+opportunity there but it solidifies that
+
+379
+00:14:21,440 --> 00:14:24,159
+that yes now something like 24/7
+
+380
+00:14:24,159 --> 00:14:25,919
+availability signal it's saying that it
+
+381
+00:14:25,919 --> 00:14:27,839
+is also a very important ranking factor
+
+382
+00:14:27,839 --> 00:14:30,240
+in this niche. So if you didn't do this
+
+383
+00:14:30,240 --> 00:14:32,078
+exercise fully, maybe you would see,
+
+384
+00:14:32,078 --> 00:14:34,078
+okay, why do I need to be 24 available
+
+385
+00:14:34,078 --> 00:14:36,799
+24/7? If the competitors are doing it,
+
+386
+00:14:36,799 --> 00:14:38,639
+let them do it. I I would just be
+
+387
+00:14:38,639 --> 00:14:41,440
+available maybe 9 to5. But for your
+
+388
+00:14:41,440 --> 00:14:43,120
+Google business profile to actually rank
+
+389
+00:14:43,120 --> 00:14:45,440
+and dominate, this is you have to do
+
+390
+00:14:45,440 --> 00:14:47,519
+this because four out of five
+
+391
+00:14:47,519 --> 00:14:49,198
+competitors have listed themselves 24
+
+392
+00:14:49,198 --> 00:14:51,519
+open 24 hours. So you cannot actually
+
+393
+00:14:51,519 --> 00:14:54,879
+rank without being open 24/7. If you
+
+394
+00:14:54,879 --> 00:14:58,159
+especially if you're a new player then
+
+395
+00:14:58,159 --> 00:15:00,480
+Manhattan core proximity is very
+
+396
+00:15:00,480 --> 00:15:03,198
+important. So now it has given also like
+
+397
+00:15:03,198 --> 00:15:05,360
+this thing secondary C category
+
+398
+00:15:05,360 --> 00:15:07,519
+saturation. So it's saying RR plumbing
+
+399
+00:15:07,519 --> 00:15:09,120
+has eight plus visible secondary
+
+400
+00:15:09,120 --> 00:15:11,360
+categories also it has listed it. No
+
+401
+00:15:11,360 --> 00:15:13,278
+other competitor shows this bread number
+
+402
+00:15:13,278 --> 00:15:16,078
+two to number five display only plumber
+
+403
+00:15:16,078 --> 00:15:18,720
+as visible category. So if if you ask me
+
+404
+00:15:18,720 --> 00:15:21,679
+like any business okay how do I come up
+
+405
+00:15:21,679 --> 00:15:23,919
+with like added advantage in ranking for
+
+406
+00:15:23,919 --> 00:15:26,480
+Google business profile it is right here
+
+407
+00:15:26,480 --> 00:15:28,480
+you see the number one ranking has all
+
+408
+00:15:28,480 --> 00:15:30,559
+of these secondary ones all the other
+
+409
+00:15:30,559 --> 00:15:32,879
+ones do not have it so if I were to to
+
+410
+00:15:32,879 --> 00:15:35,759
+start I'd probably look into okay do I
+
+411
+00:15:35,759 --> 00:15:37,679
+exactly provide any of these services if
+
+412
+00:15:37,679 --> 00:15:39,679
+I do I'll just go ahead and add it for
+
+413
+00:15:39,679 --> 00:15:42,000
+sure in my Google business profile and
+
+414
+00:15:42,000 --> 00:15:44,480
+then Google post activity is also again
+
+415
+00:15:44,480 --> 00:15:47,919
+it has as it is saying So like like I
+
+416
+00:15:47,919 --> 00:15:49,759
+said, I mean again all of this to put
+
+417
+00:15:49,759 --> 00:15:52,159
+together and give it as this is exactly
+
+418
+00:15:52,159 --> 00:15:54,799
+what you buy as an SEO audit, right?
+
+419
+00:15:54,799 --> 00:15:57,600
+You'd go and you pay an SEO agency and
+
+420
+00:15:57,600 --> 00:15:59,679
+say do a Google business profile audit
+
+421
+00:15:59,679 --> 00:16:01,679
+of mine and my competitors and this is
+
+422
+00:16:01,679 --> 00:16:03,519
+what they would come up with maybe in in
+
+423
+00:16:03,519 --> 00:16:06,480
+a in a few weeks and this is exactly
+
+424
+00:16:06,480 --> 00:16:08,320
+what they would also come up with. So
+
+425
+00:16:08,320 --> 00:16:10,240
+that is where I feel like something like
+
+426
+00:16:10,240 --> 00:16:12,720
+cloud co-work just puts you in the
+
+427
+00:16:12,720 --> 00:16:14,879
+position as a business owner that you
+
+428
+00:16:14,879 --> 00:16:17,440
+never before because all you had to do
+
+429
+00:16:17,440 --> 00:16:19,198
+was just give these prompts and just do
+
+430
+00:16:19,198 --> 00:16:20,720
+your work what you were doing. Let it
+
+431
+00:16:20,720 --> 00:16:22,639
+keep running on your system and you do
+
+432
+00:16:22,639 --> 00:16:24,000
+not even need to come back and look at
+
+433
+00:16:24,000 --> 00:16:26,000
+it at all and it will it will just
+
+434
+00:16:26,000 --> 00:16:28,320
+finalize everything for you and then you
+
+435
+00:16:28,320 --> 00:16:30,240
+can maybe get get all of this output in
+
+436
+00:16:30,240 --> 00:16:32,639
+an Excel format or in a PDF whatever you
+
+437
+00:16:32,639 --> 00:16:35,519
+like and you and more than that after
+
+438
+00:16:35,519 --> 00:16:37,120
+this you can basically give it all of
+
+439
+00:16:37,120 --> 00:16:38,639
+the access and you can just ask it to
+
+440
+00:16:38,639 --> 00:16:40,559
+fix it and it will do that for you. So
+
+441
+00:16:40,559 --> 00:16:42,559
+it's not even like I've gotten all of
+
+442
+00:16:42,559 --> 00:16:44,879
+this data what do I do with it? This
+
+443
+00:16:44,879 --> 00:16:47,120
+will actually go and execute it for you
+
+444
+00:16:47,120 --> 00:16:48,399
+as well.
+
+445
+00:16:48,399 --> 00:16:51,360
+Have you fact checked uh do Yeah, I'm
+
+446
+00:16:51,360 --> 00:16:52,799
+sure you have. To what extent have you
+
+447
+00:16:52,799 --> 00:16:55,039
+fact checked the information that cloud
+
+448
+00:16:55,039 --> 00:16:56,639
+gets just to make sure there aren't
+
+449
+00:16:56,639 --> 00:16:58,159
+hallucinations
+
+450
+00:16:58,159 --> 00:17:01,839
+and and things are consistently correct?
+
+451
+00:17:01,839 --> 00:17:04,318
+>> Yeah, it was very correct in most cases
+
+452
+00:17:04,318 --> 00:17:06,318
+like the number of reviews. Only thing I
+
+453
+00:17:06,318 --> 00:17:08,959
+saw that was not ex 100% accurate maybe
+
+454
+00:17:08,959 --> 00:17:11,359
+it was not able to extract that data was
+
+455
+00:17:11,359 --> 00:17:13,599
+the photos one like uh it was not able
+
+456
+00:17:13,599 --> 00:17:15,919
+to and and it didn't hallucinate. It did
+
+457
+00:17:15,919 --> 00:17:18,400
+say I don't know. I was not able to to
+
+458
+00:17:18,400 --> 00:17:20,880
+go through it. So you can just maybe run
+
+459
+00:17:20,880 --> 00:17:22,640
+this part of the prompt again and see
+
+460
+00:17:22,640 --> 00:17:24,720
+how well it does. But it is very
+
+461
+00:17:24,720 --> 00:17:26,720
+accurate because when you see it doing
+
+462
+00:17:26,720 --> 00:17:29,038
+stuff, you'll you'll know that okay why
+
+463
+00:17:29,038 --> 00:17:31,359
+this is being done and you will see this
+
+464
+00:17:31,359 --> 00:17:33,119
+there. It is actually doing it and not
+
+465
+00:17:33,119 --> 00:17:34,558
+hallucinating it.
+
+466
+00:17:34,558 --> 00:17:36,720
+>> And so you're using this in your agency
+
+467
+00:17:36,720 --> 00:17:38,558
+right now or not yet.
+
+468
+00:17:38,558 --> 00:17:42,400
+>> Yes. So uh I am just uh like I over the
+
+469
+00:17:42,400 --> 00:17:43,679
+weekend I have been just setting up
+
+470
+00:17:43,679 --> 00:17:46,240
+systems and everything and uh maybe
+
+471
+00:17:46,240 --> 00:17:48,400
+tomorrow I'll be having a call with with
+
+472
+00:17:48,400 --> 00:17:50,720
+all uh all hands on deck and I'll be
+
+473
+00:17:50,720 --> 00:17:52,319
+just showing them around that now this
+
+474
+00:17:52,319 --> 00:17:54,079
+because this will just speed up so many
+
+475
+00:17:54,079 --> 00:17:56,880
+of our tasks because one SEO person it
+
+476
+00:17:56,880 --> 00:17:59,119
+would have taken almost 5 6 hours to do
+
+477
+00:17:59,119 --> 00:18:02,000
+just do this to come up to a point where
+
+478
+00:18:02,000 --> 00:18:04,480
+we send an audit report to a client that
+
+479
+00:18:04,480 --> 00:18:06,000
+see these are the things that needs to
+
+480
+00:18:06,000 --> 00:18:07,279
+be changed these this is what your
+
+481
+00:18:07,279 --> 00:18:10,000
+competitor is It used to take four five
+
+482
+00:18:10,000 --> 00:18:12,640
+hours and this will be done on its own
+
+483
+00:18:12,640 --> 00:18:15,038
+and then maybe yes the person can fact
+
+484
+00:18:15,038 --> 00:18:17,839
+check stuff but you can also get cla
+
+485
+00:18:17,839 --> 00:18:20,558
+again to fact check itself too. So just
+
+486
+00:18:20,558 --> 00:18:21,279
+like AI
+
+487
+00:18:21,279 --> 00:18:22,960
+>> and then and then you take this and you
+
+488
+00:18:22,960 --> 00:18:25,599
+apply your branding to it to to present
+
+489
+00:18:25,599 --> 00:18:27,599
+it really nicely.
+
+490
+00:18:27,599 --> 00:18:29,839
+>> Exactly. Yeah. And and then you just go
+
+491
+00:18:29,839 --> 00:18:32,798
+out and do the execution as well. You
+
+492
+00:18:32,798 --> 00:18:34,240
+can actually ask it to help with the
+
+493
+00:18:34,240 --> 00:18:36,319
+execution. So if you have the access to
+
+494
+00:18:36,319 --> 00:18:37,919
+the Google b your Google business
+
+495
+00:18:37,919 --> 00:18:40,880
+profile you just tell chrome that open
+
+496
+00:18:40,880 --> 00:18:43,200
+business.google.com/loations
+
+497
+00:18:43,200 --> 00:18:46,720
+and uh scroll to my xyz location change
+
+498
+00:18:46,720 --> 00:18:49,038
+the prim uh then click on edit and and
+
+499
+00:18:49,038 --> 00:18:51,038
+just change the primary category to this
+
+500
+00:18:51,038 --> 00:18:52,960
+it will do it for you that is the main
+
+501
+00:18:52,960 --> 00:18:55,200
+difference like with any other AI they
+
+502
+00:18:55,200 --> 00:18:57,119
+will just tell you okay go do this now
+
+503
+00:18:57,119 --> 00:18:59,279
+click on this click on this this will
+
+504
+00:18:59,279 --> 00:19:01,759
+actually do it for you
+
+505
+00:19:01,759 --> 00:19:03,679
+>> that's great
+
+506
+00:19:03,679 --> 00:19:05,759
+dude I love I I love I love your
+
+507
+00:19:05,759 --> 00:19:08,960
+enthusiasm, man. I It's uh like Yeah,
+
+508
+00:19:08,960 --> 00:19:11,679
+it's it's awesome and the depth of this
+
+509
+00:19:11,679 --> 00:19:14,798
+report is so cool.
+
+510
+00:19:14,798 --> 00:19:16,640
+>> Yeah. And I mean I even I was surprised
+
+511
+00:19:16,640 --> 00:19:19,599
+because it just say it will just save me
+
+512
+00:19:19,599 --> 00:19:22,160
+also a lot of cost time and and it will
+
+513
+00:19:22,160 --> 00:19:24,079
+make the execution also really fast for
+
+514
+00:19:24,079 --> 00:19:26,640
+everyone that even for agencies just
+
+515
+00:19:26,640 --> 00:19:28,798
+putting together this report is a lot of
+
+516
+00:19:28,798 --> 00:19:30,400
+work which could be now done very
+
+517
+00:19:30,400 --> 00:19:33,119
+quickly and then you use your SEO brain
+
+518
+00:19:33,119 --> 00:19:34,880
+to make sure everything is right and all
+
+519
+00:19:34,880 --> 00:19:37,279
+of that but just the basic work can be
+
+520
+00:19:37,279 --> 00:19:39,519
+done so so quickly now that yeah it will
+
+521
+00:19:39,519 --> 00:19:41,599
+it will be magical for for the agency as
+
+522
+00:19:41,599 --> 00:19:42,160
+well.
+
+523
+00:19:42,160 --> 00:19:44,798
+>> Amazing.
+
+524
+00:19:44,798 --> 00:19:46,798
+And so so this is one. Now let me show
+
+525
+00:19:46,798 --> 00:19:49,599
+you uh another one that we are doing.
+
+526
+00:19:49,599 --> 00:19:52,558
+It's complete onpage SEO audit of any
+
+527
+00:19:52,558 --> 00:19:55,119
+page for that matter. So the prompt
+
+528
+00:19:55,119 --> 00:19:57,119
+basically tells it that it is a senior
+
+529
+00:19:57,119 --> 00:19:59,599
+on page SEO editor and we are going to
+
+530
+00:19:59,599 --> 00:20:02,400
+input pages and and tell tell it the
+
+531
+00:20:02,400 --> 00:20:05,119
+primary keyword for that page and then
+
+532
+00:20:05,119 --> 00:20:07,519
+it will present uh present you with a
+
+533
+00:20:07,519 --> 00:20:10,480
+lot of data again. So let's see how it
+
+534
+00:20:10,480 --> 00:20:13,599
+did. So I I just randomly pulled up any
+
+535
+00:20:13,599 --> 00:20:16,240
+site. It was right plumbing NYC. And the
+
+536
+00:20:16,240 --> 00:20:18,480
+primary keyword is plumber New York for
+
+537
+00:20:18,480 --> 00:20:21,519
+them. Now I just gave all of this and I
+
+538
+00:20:21,519 --> 00:20:23,200
+basically went to sleep and it it did
+
+539
+00:20:23,200 --> 00:20:25,919
+everything on itself.
+
+540
+00:20:25,919 --> 00:20:27,359
+And you can see how it's doing like
+
+541
+00:20:27,359 --> 00:20:29,119
+first it's it it went there and loaded
+
+542
+00:20:29,119 --> 00:20:31,759
+the page. Then uh it it tried to capture
+
+543
+00:20:31,759 --> 00:20:35,200
+a screenshot. Then every step now it is
+
+544
+00:20:35,200 --> 00:20:36,480
+trying to read the page source to
+
+545
+00:20:36,480 --> 00:20:38,880
+extract technical elements. And if you
+
+546
+00:20:38,880 --> 00:20:40,798
+uh click on this, it also says that it
+
+547
+00:20:40,798 --> 00:20:43,359
+was able to read the page. Now it it got
+
+548
+00:20:43,359 --> 00:20:46,480
+the technical SEO elements. It every
+
+549
+00:20:46,480 --> 00:20:49,119
+step it did. And finally, it presents to
+
+550
+00:20:49,119 --> 00:20:51,599
+you with the on page SEO audit report.
+
+551
+00:20:51,599 --> 00:20:54,640
+Now for this particular URL, it's saying
+
+552
+00:20:54,640 --> 00:20:57,038
+it uh I I've asked it for five like a
+
+553
+00:20:57,038 --> 00:20:59,119
+bullet point summary of of big wins and
+
+554
+00:20:59,119 --> 00:21:01,200
+big problems that are there. So big win
+
+555
+00:21:01,200 --> 00:21:03,200
+was that yes, you have a lot of good uh
+
+556
+00:21:03,200 --> 00:21:06,000
+reviews and all of that. big problem is
+
+557
+00:21:06,000 --> 00:21:09,119
+that it is not using plumber New York as
+
+558
+00:21:09,119 --> 00:21:11,679
+the keyword here. It's using plumbing
+
+559
+00:21:11,679 --> 00:21:14,319
+NYC. But if if you let's say if you want
+
+560
+00:21:14,319 --> 00:21:16,240
+to rank mainly for plumber New York more
+
+561
+00:21:16,240 --> 00:21:17,599
+than anything like plum more than
+
+562
+00:21:17,599 --> 00:21:20,480
+plumbing NYC I'm sure generally people
+
+563
+00:21:20,480 --> 00:21:22,480
+would search for plumbumber or plumbers
+
+564
+00:21:22,480 --> 00:21:24,720
+and the city not plumbing at the city
+
+565
+00:21:24,720 --> 00:21:26,640
+but yeah maybe we can take a look at the
+
+566
+00:21:26,640 --> 00:21:29,038
+data. So it just it saw it and it it
+
+567
+00:21:29,038 --> 00:21:31,038
+very quickly flagged that out. Another
+
+568
+00:21:31,038 --> 00:21:32,558
+thing it flagged very quickly is it's
+
+569
+00:21:32,558 --> 00:21:34,720
+missing local business schema. It has
+
+570
+00:21:34,720 --> 00:21:36,880
+generic organization web page schema and
+
+571
+00:21:36,880 --> 00:21:38,798
+all of that but it is missing local
+
+572
+00:21:38,798 --> 00:21:41,759
+business schema. Then it also did page
+
+573
+00:21:41,759 --> 00:21:44,000
+speed inside test for me and then it it
+
+574
+00:21:44,000 --> 00:21:46,240
+showed that it needs improvement and
+
+575
+00:21:46,240 --> 00:21:49,359
+images have are missing all text. Now I
+
+576
+00:21:49,359 --> 00:21:51,279
+have what I've done asked is to put all
+
+577
+00:21:51,279 --> 00:21:53,359
+of the findings in a table. So for
+
+578
+00:21:53,359 --> 00:21:56,240
+example title tag was this and it is
+
+579
+00:21:56,240 --> 00:21:58,000
+saying that it needs improvement and why
+
+580
+00:21:58,000 --> 00:22:00,640
+it matters is also explained. So now
+
+581
+00:22:00,640 --> 00:22:02,880
+let's say from an agency point of view,
+
+582
+00:22:02,880 --> 00:22:04,558
+you do not even need to explain it to
+
+583
+00:22:04,558 --> 00:22:05,839
+your client. You just send this report
+
+584
+00:22:05,839 --> 00:22:07,519
+and they have everything that they need
+
+585
+00:22:07,519 --> 00:22:09,679
+to understand why this is not working or
+
+586
+00:22:09,679 --> 00:22:12,480
+why this needs a change.
+
+587
+00:22:12,480 --> 00:22:15,839
+Similarly, H1 element is wrong. Uh uh it
+
+588
+00:22:15,839 --> 00:22:17,759
+it's not saying plumber right now. So if
+
+589
+00:22:17,759 --> 00:22:19,279
+if plumber New York was your main
+
+590
+00:22:19,279 --> 00:22:21,599
+keyword, that is what it it should use.
+
+591
+00:22:21,599 --> 00:22:25,599
+Then hierarchy is also saying it has uh
+
+592
+00:22:25,599 --> 00:22:28,400
+uh they want the phone number is is
+
+593
+00:22:28,400 --> 00:22:30,880
+incorrectly marked as an H2 like like
+
+594
+00:22:30,880 --> 00:22:33,279
+these are very small on pages errors
+
+595
+00:22:33,279 --> 00:22:35,279
+that I see across audit for most
+
+596
+00:22:35,279 --> 00:22:37,599
+businesses that their H2 would be like a
+
+597
+00:22:37,599 --> 00:22:39,038
+phone number which does not make sense
+
+598
+00:22:39,038 --> 00:22:42,240
+to be kept as an H2 all of that and so
+
+599
+00:22:42,240 --> 00:22:46,079
+and similarly uh nap consistency checked
+
+600
+00:22:46,079 --> 00:22:48,000
+and it it is saying that it it is
+
+601
+00:22:48,000 --> 00:22:51,200
+consistent then it's not mentioning any
+
+602
+00:22:51,200 --> 00:22:53,119
+city or neighborhood there. So that it
+
+603
+00:22:53,119 --> 00:22:54,640
+checked and it is saying that this is
+
+604
+00:22:54,640 --> 00:22:57,200
+priority one needs to be fixed because
+
+605
+00:22:57,200 --> 00:22:59,679
+they are not mentioning any nearby towns
+
+606
+00:22:59,679 --> 00:23:01,839
+or or locations on their page.
+
+607
+00:23:01,839 --> 00:23:04,159
+>> So all of that I mean I don't want to
+
+608
+00:23:04,159 --> 00:23:06,400
+bore you with with each step but you can
+
+609
+00:23:06,400 --> 00:23:08,720
+see you can see how well it has and it
+
+610
+00:23:08,720 --> 00:23:11,759
+has also given priority P 0 P1 P2 on how
+
+611
+00:23:11,759 --> 00:23:14,000
+you have to execute. Then I've asked it
+
+612
+00:23:14,000 --> 00:23:16,640
+to put together an action step. So okay
+
+613
+00:23:16,640 --> 00:23:18,000
+very well you've given me all of that
+
+614
+00:23:18,000 --> 00:23:20,000
+data but now put together an accent step
+
+615
+00:23:20,000 --> 00:23:22,480
+for me. So it it also went ahead and and
+
+616
+00:23:22,480 --> 00:23:25,599
+it has it has rewrote it rewrote the H1
+
+617
+00:23:25,599 --> 00:23:27,759
+to be this and it's it's saying that the
+
+618
+00:23:27,759 --> 00:23:29,759
+impact would be high. Then it has also
+
+619
+00:23:29,759 --> 00:23:32,000
+given like add add this local business
+
+620
+00:23:32,000 --> 00:23:34,798
+schema fix all of the missing anchor
+
+621
+00:23:34,798 --> 00:23:38,319
+tech uh um image or text how do you how
+
+622
+00:23:38,319 --> 00:23:41,440
+do you optimize the uh speed loading all
+
+623
+00:23:41,440 --> 00:23:43,200
+of that. As you can see, it's so such a
+
+624
+00:23:43,200 --> 00:23:46,240
+detailed thing and what is the best
+
+625
+00:23:46,240 --> 00:23:48,159
+thing is that I can just give you it has
+
+626
+00:23:48,159 --> 00:23:50,720
+given you the exact schema all of that
+
+627
+00:23:50,720 --> 00:23:52,798
+and if you do not know how to do it, you
+
+628
+00:23:52,798 --> 00:23:54,480
+can basically give it WordPress access
+
+629
+00:23:54,480 --> 00:23:55,919
+and just tell it go to
+
+630
+00:23:55,919 --> 00:23:58,919
+writeplumbingnenyc.com/wpadmin
+
+631
+00:23:59,038 --> 00:24:01,279
+login using these credentials. It will
+
+632
+00:24:01,279 --> 00:24:03,519
+login for you and then it will actually
+
+633
+00:24:03,519 --> 00:24:05,679
+go ahead and and maybe install a plug-in
+
+634
+00:24:05,679 --> 00:24:07,919
+to add this command. It will actually do
+
+635
+00:24:07,919 --> 00:24:11,919
+it for you right from here. So any page
+
+636
+00:24:11,919 --> 00:24:12,960
+you throw at
+
+637
+00:24:12,960 --> 00:24:15,679
+>> but do a backup before you do that
+
+638
+00:24:15,679 --> 00:24:17,599
+>> 100%. Yeah,
+
+639
+00:24:17,599 --> 00:24:19,839
+>> and if it's not ranking for anything,
+
+640
+00:24:19,839 --> 00:24:22,880
+well ain't good anyways.
+
+641
+00:24:22,880 --> 00:24:25,440
+>> But yeah, like I said, I mean, uh, keep
+
+642
+00:24:25,440 --> 00:24:27,440
+a check on it. Obviously, it's AI, so
+
+643
+00:24:27,440 --> 00:24:29,759
+there could always be hallucination or
+
+644
+00:24:29,759 --> 00:24:33,038
+things on those lines. But yes, I most
+
+645
+00:24:33,038 --> 00:24:35,119
+of it is very accurate because I did
+
+646
+00:24:35,119 --> 00:24:37,839
+check uh manually. I checked the the
+
+647
+00:24:37,839 --> 00:24:40,000
+meta title and H1 of the page and it was
+
+648
+00:24:40,000 --> 00:24:42,079
+it is exactly what it was saying uh that
+
+649
+00:24:42,079 --> 00:24:44,880
+Claude Co was saying. So that's that's
+
+650
+00:24:44,880 --> 00:24:47,200
+it. It is mostly accurate but again with
+
+651
+00:24:47,200 --> 00:24:50,000
+anything AI keep a check for sure.
+
+652
+00:24:50,000 --> 00:24:51,599
+>> Yeah.
+
+653
+00:24:51,599 --> 00:24:53,359
+>> And so so this is a very detailed prompt
+
+654
+00:24:53,359 --> 00:24:55,919
+we are using for that on page. I'll send
+
+655
+00:24:55,919 --> 00:24:58,159
+that over as well. Then there is schema
+
+656
+00:24:58,159 --> 00:25:02,400
+audit. Next thing we did was for any uh
+
+657
+00:25:02,400 --> 00:25:04,960
+business for that matter. I have just
+
+658
+00:25:04,960 --> 00:25:07,278
+given it this prompt that I this is my
+
+659
+00:25:07,278 --> 00:25:09,759
+business and I want to open the page.
+
+660
+00:25:09,759 --> 00:25:11,519
+Look at all of the schemas there are
+
+661
+00:25:11,519 --> 00:25:13,759
+there on that page. Tell me what schemas
+
+662
+00:25:13,759 --> 00:25:15,759
+are missing. give me all of that schema.
+
+663
+00:25:15,759 --> 00:25:17,679
+So if if you do that in on page SEO
+
+664
+00:25:17,679 --> 00:25:19,278
+audit, it will automatically anyways
+
+665
+00:25:19,278 --> 00:25:21,038
+give you that those schema. But if you
+
+666
+00:25:21,038 --> 00:25:23,038
+just want to do the schema audit, it
+
+667
+00:25:23,038 --> 00:25:24,960
+will give you all of those schemas as
+
+668
+00:25:24,960 --> 00:25:28,159
+well in very in after writing everything
+
+669
+00:25:28,159 --> 00:25:30,319
+and then uh you can just basically copy
+
+670
+00:25:30,319 --> 00:25:32,240
+copy paste and get it live on the site
+
+671
+00:25:32,240 --> 00:25:34,880
+or you can ask again cloud co to do it
+
+672
+00:25:34,880 --> 00:25:38,720
+for you. So these are few things and
+
+673
+00:25:38,720 --> 00:25:40,960
+these are just few things that we can I
+
+674
+00:25:40,960 --> 00:25:42,400
+mean it just opens up so many
+
+675
+00:25:42,400 --> 00:25:44,960
+possibility. The way I was also also
+
+676
+00:25:44,960 --> 00:25:49,278
+doing it is uh I can show you um
+
+677
+00:25:49,278 --> 00:25:52,720
+about researching top roofers and it it
+
+678
+00:25:52,720 --> 00:25:54,319
+will go to Google maps. It will type
+
+679
+00:25:54,319 --> 00:25:55,839
+that keyword. It will find all of the
+
+680
+00:25:55,839 --> 00:25:58,240
+business profiles do everything for you.
+
+681
+00:25:58,240 --> 00:26:00,480
+It can also if you have any SEO tool for
+
+682
+00:26:00,480 --> 00:26:02,798
+that matter for example uh if you have
+
+683
+00:26:02,798 --> 00:26:06,640
+HS Uber suggest it will log to you for
+
+684
+00:26:06,640 --> 00:26:08,558
+that and actually do all of that. So for
+
+685
+00:26:08,558 --> 00:26:11,519
+example I I told it here that go to HS
+
+686
+00:26:11,519 --> 00:26:13,679
+keyword explorer and for the keyword
+
+687
+00:26:13,679 --> 00:26:16,400
+roofer New York open the first site and
+
+688
+00:26:16,400 --> 00:26:18,880
+that is a business not a directory. So
+
+689
+00:26:18,880 --> 00:26:21,200
+it it also understands very clearly that
+
+690
+00:26:21,200 --> 00:26:23,038
+okay only open the site that is a
+
+691
+00:26:23,038 --> 00:26:25,038
+business and it's not a Yelp or anything
+
+692
+00:26:25,038 --> 00:26:26,798
+and then I've opened as it opened the
+
+693
+00:26:26,798 --> 00:26:28,880
+page that is ranking do a quick on page
+
+694
+00:26:28,880 --> 00:26:31,038
+like this is a very basic prompt but it
+
+695
+00:26:31,038 --> 00:26:34,079
+actually opened HS did all of that work
+
+696
+00:26:34,079 --> 00:26:36,000
+for for me and and gave me all of that
+
+697
+00:26:36,000 --> 00:26:38,960
+report. So now I gave it a random
+
+698
+00:26:38,960 --> 00:26:41,200
+another one I said do a complete on page
+
+699
+00:26:41,200 --> 00:26:43,519
+SEO audit for me and tell me five things
+
+700
+00:26:43,519 --> 00:26:45,119
+I'm doing right and five things I'm
+
+701
+00:26:45,119 --> 00:26:48,880
+doing wrong. So the like I said the the
+
+702
+00:26:48,880 --> 00:26:50,640
+brilliance of it is it will actually do
+
+703
+00:26:50,640 --> 00:26:52,960
+stuff for you. And one last thing I'
+
+704
+00:26:52,960 --> 00:26:56,079
+I've prepared uh is for the rankability
+
+705
+00:26:56,079 --> 00:27:00,079
+of any page like I I'm just ask it this
+
+706
+00:27:00,079 --> 00:27:03,119
+is a page this is my site I wanted to
+
+707
+00:27:03,119 --> 00:27:05,440
+open Chrome go to Google and and search
+
+708
+00:27:05,440 --> 00:27:07,919
+for the target keyword which is uh again
+
+709
+00:27:07,919 --> 00:27:10,558
+plumber New York and then look at other
+
+710
+00:27:10,558 --> 00:27:13,119
+sites and compare it with my page. So it
+
+711
+00:27:13,119 --> 00:27:15,200
+it pulled up these three organic results
+
+712
+00:27:15,200 --> 00:27:17,839
+from Google search and then it has
+
+713
+00:27:17,839 --> 00:27:21,119
+compared it to top lumber NYC and it is
+
+714
+00:27:21,119 --> 00:27:23,359
+saying and it is giving like what are
+
+715
+00:27:23,359 --> 00:27:24,880
+the things that we are not doing what
+
+716
+00:27:24,880 --> 00:27:27,839
+are doing and why and it then gave a
+
+717
+00:27:27,839 --> 00:27:29,839
+verdict that we deserve to rank lower
+
+718
+00:27:29,839 --> 00:27:31,599
+because these are the few things that we
+
+719
+00:27:31,599 --> 00:27:34,079
+do not have and is also just giving me a
+
+720
+00:27:34,079 --> 00:27:36,079
+very straightforward action items that
+
+721
+00:27:36,079 --> 00:27:38,720
+do do these few things and you'll see
+
+722
+00:27:38,720 --> 00:27:41,519
+see more improvement in ranking. So even
+
+723
+00:27:41,519 --> 00:27:43,119
+if you do not have a lot of SEO
+
+724
+00:27:43,119 --> 00:27:44,798
+experience, just fixing these things
+
+725
+00:27:44,798 --> 00:27:47,278
+itself can give you a good uh ranking
+
+726
+00:27:47,278 --> 00:27:49,599
+boost. Uh overall,
+
+727
+00:27:49,599 --> 00:27:52,240
+>> how did you set it up?
+
+728
+00:27:52,240 --> 00:27:54,960
+>> It was very simple. Uh basically I I go
+
+729
+00:27:54,960 --> 00:27:56,960
+I went to claude co-work and down and
+
+730
+00:27:56,960 --> 00:27:58,319
+there was an option to download
+
+731
+00:27:58,319 --> 00:28:00,319
+especially for Mac and Windows. I think
+
+732
+00:28:00,319 --> 00:28:03,599
+both was there. So uh you go to claude
+
+733
+00:28:03,599 --> 00:28:07,200
+and from here uh I think it was this
+
+734
+00:28:07,200 --> 00:28:08,798
+only
+
+735
+00:28:08,798 --> 00:28:11,519
+from introducing co-work I I went to the
+
+736
+00:28:11,519 --> 00:28:13,200
+download link
+
+737
+00:28:13,200 --> 00:28:16,480
+>> and then what is flawed only. Yeah.
+
+738
+00:28:16,480 --> 00:28:18,319
+>> Yeah. So it it needs a few permissions
+
+739
+00:28:18,319 --> 00:28:21,359
+especially uh it it installs uh
+
+740
+00:28:21,359 --> 00:28:23,359
+something in Chrome for for for it to do
+
+741
+00:28:23,359 --> 00:28:25,359
+all of that work for you. So and one
+
+742
+00:28:25,359 --> 00:28:27,519
+more thing is every time it accesses a
+
+743
+00:28:27,519 --> 00:28:29,599
+new website you'll have to allow that
+
+744
+00:28:29,599 --> 00:28:31,919
+access. So it's not like full access all
+
+745
+00:28:31,919 --> 00:28:33,919
+the time for it. Once you allow that
+
+746
+00:28:33,919 --> 00:28:35,599
+access then only it's able to do it. So
+
+747
+00:28:35,599 --> 00:28:36,159
+for example
+
+748
+00:28:36,159 --> 00:28:37,759
+>> I mean a website that requires login
+
+749
+00:28:37,759 --> 00:28:39,519
+access.
+
+750
+00:28:39,519 --> 00:28:42,640
+>> No for it to access Chrome like any new
+
+751
+00:28:42,640 --> 00:28:44,960
+website. For example, if I'm opening
+
+752
+00:28:44,960 --> 00:28:46,720
+your website and I want it to do
+
+753
+00:28:46,720 --> 00:28:49,119
+something some analysis on that it it
+
+754
+00:28:49,119 --> 00:28:50,880
+will require a separate permission from
+
+755
+00:28:50,880 --> 00:28:53,119
+you that I am going to access this site.
+
+756
+00:28:53,119 --> 00:28:55,038
+Can I access it? And then you allow then
+
+757
+00:28:55,038 --> 00:28:57,919
+only that happens. Oh, just to so so if
+
+758
+00:28:57,919 --> 00:28:59,839
+you're actually doing competitive if
+
+759
+00:28:59,839 --> 00:29:01,679
+you're like looking through a SER
+
+760
+00:29:01,679 --> 00:29:03,679
+because like so like let's just say 10
+
+761
+00:29:03,679 --> 00:29:06,240
+results in a SER it has to ask you for
+
+762
+00:29:06,240 --> 00:29:08,159
+permission 10 times to go and look at
+
+763
+00:29:08,159 --> 00:29:08,720
+each website.
+
+764
+00:29:08,720 --> 00:29:09,919
+>> Yeah. Ah
+
+765
+00:29:09,919 --> 00:29:11,679
+>> yeah that is that is one problem right
+
+766
+00:29:11,679 --> 00:29:15,679
+now is uh and I maybe they'll solve this
+
+767
+00:29:15,679 --> 00:29:17,759
+with some update or I don't know if this
+
+768
+00:29:17,759 --> 00:29:20,000
+is exactly the way it is built but yeah
+
+769
+00:29:20,000 --> 00:29:22,240
+that also gives you more control on so
+
+770
+00:29:22,240 --> 00:29:24,000
+once you at you have to just give it
+
+771
+00:29:24,000 --> 00:29:25,919
+give that permission one time like I've
+
+772
+00:29:25,919 --> 00:29:27,519
+given the permission for anything to do
+
+773
+00:29:27,519 --> 00:29:29,679
+on hs and it will just it then it will
+
+774
+00:29:29,679 --> 00:29:31,759
+not ask you for any permissions for that
+
+775
+00:29:31,759 --> 00:29:33,359
+site but the moment
+
+776
+00:29:33,359 --> 00:29:35,038
+>> when I was watching I'm like I'm like oh
+
+777
+00:29:35,038 --> 00:29:36,480
+yeah this would be great for it to go
+
+778
+00:29:36,480 --> 00:29:39,038
+actually like do analysis of a
+
+779
+00:29:39,038 --> 00:29:41,200
+cuz like you have all of your keywords
+
+780
+00:29:41,200 --> 00:29:44,000
+>> and I I I still would still prefer to do
+
+781
+00:29:44,000 --> 00:29:46,240
+keyword research myself like find the
+
+782
+00:29:46,240 --> 00:29:47,519
+keywords but if you have a list of
+
+783
+00:29:47,519 --> 00:29:49,679
+keywords and you could say look at this
+
+784
+00:29:49,679 --> 00:29:52,558
+SER figure out the SERs that where the
+
+785
+00:29:52,558 --> 00:29:54,480
+keyword is not being properly optimized
+
+786
+00:29:54,480 --> 00:29:57,839
+for and then go and actually click into
+
+787
+00:29:57,839 --> 00:29:59,679
+in the keywords that look like they're
+
+788
+00:29:59,679 --> 00:30:02,240
+not properly or maybe keywords that look
+
+789
+00:30:02,240 --> 00:30:04,079
+like they're just like you're not sure.
+
+790
+00:30:04,079 --> 00:30:07,519
+go into the actual pages and see if the
+
+791
+00:30:07,519 --> 00:30:10,720
+pages satisfy search intent properly and
+
+792
+00:30:10,720 --> 00:30:12,079
+uh yeah that would be that would be a
+
+793
+00:30:12,079 --> 00:30:14,480
+very cool thing to automate
+
+794
+00:30:14,480 --> 00:30:17,759
+>> actually uh so I what I tried was let's
+
+795
+00:30:17,759 --> 00:30:19,919
+let's do this together so I'll ask it to
+
+796
+00:30:19,919 --> 00:30:22,798
+open h open chrome
+
+797
+00:30:22,798 --> 00:30:26,398
+go to hrefs uh and I think let me just
+
+798
+00:30:26,398 --> 00:30:29,359
+put it the put the keyword explorer uh
+
+799
+00:30:29,359 --> 00:30:32,880
+directly here go to
+
+800
+00:30:32,880 --> 00:30:36,640
+and then let's do maybe uh
+
+801
+00:30:36,640 --> 00:30:39,599
+do the search for give me just a any
+
+802
+00:30:39,599 --> 00:30:41,599
+random keyword for that matter anything
+
+803
+00:30:41,599 --> 00:30:43,359
+broad. Uh
+
+804
+00:30:43,359 --> 00:30:47,200
+>> okay standing desks for offices.
+
+805
+00:30:47,200 --> 00:30:49,599
+>> So so let let's just do standing desk
+
+806
+00:30:49,599 --> 00:30:53,599
+for example. And next is find uh find
+
+807
+00:30:53,599 --> 00:30:58,319
+out or basically just scroll to the
+
+808
+00:30:58,319 --> 00:31:00,720
+questions section.
+
+809
+00:31:00,720 --> 00:31:06,240
+Open it and find me five questions that
+
+810
+00:31:06,240 --> 00:31:11,440
+people are asking. But there must be a
+
+811
+00:31:11,440 --> 00:31:16,398
+DR10 site ranking for it. uh the I'll
+
+812
+00:31:16,398 --> 00:31:18,000
+just prompt it more that there is an
+
+813
+00:31:18,000 --> 00:31:23,919
+option uh at the top that says lowest
+
+814
+00:31:23,919 --> 00:31:25,440
+DR. I'm not sure if it it will
+
+815
+00:31:25,440 --> 00:31:26,880
+automatically do it but I'm just giving
+
+816
+00:31:26,880 --> 00:31:30,319
+it uh the prompt. So let's see now I've
+
+817
+00:31:30,319 --> 00:31:32,640
+I've given it and it will start an a
+
+818
+00:31:32,640 --> 00:31:35,839
+agent. It will uh just sending request
+
+819
+00:31:35,839 --> 00:31:36,480
+and
+
+820
+00:31:36,480 --> 00:31:38,240
+>> we're just playing around.
+
+821
+00:31:38,240 --> 00:31:41,759
+>> Yeah. So this is how it is using. You
+
+822
+00:31:41,759 --> 00:31:44,079
+can see with the yellow thing that that
+
+823
+00:31:44,079 --> 00:31:46,398
+is how it's being warm. It's now going
+
+824
+00:31:46,398 --> 00:31:50,398
+on its own and it will so let me just
+
+825
+00:31:50,398 --> 00:31:52,720
+pull this up as well simultaneously so
+
+826
+00:31:52,720 --> 00:31:53,278
+we can see.
+
+827
+00:31:53,278 --> 00:31:53,839
+>> Oh, nice.
+
+828
+00:31:53,839 --> 00:31:55,278
+>> It's now sent
+
+829
+00:31:55,278 --> 00:31:58,319
+>> it's now sending a request. So go there
+
+830
+00:31:58,319 --> 00:31:59,359
+and it will
+
+831
+00:31:59,359 --> 00:32:01,038
+>> while it's doing this I I want to know.
+
+832
+00:32:01,038 --> 00:32:03,759
+So you said you're doing um a like all
+
+833
+00:32:03,759 --> 00:32:06,398
+hands-on. You said tomorrow or Yeah.
+
+834
+00:32:06,398 --> 00:32:07,759
+Yeah. Yeah.
+
+835
+00:32:07,759 --> 00:32:10,079
+>> How like um aside from what you just
+
+836
+00:32:10,079 --> 00:32:12,880
+showed us, what will you what are you
+
+837
+00:32:12,880 --> 00:32:16,240
+going to tell your team?
+
+838
+00:32:16,240 --> 00:32:18,880
+>> Few different things. So the the content
+
+839
+00:32:18,880 --> 00:32:21,200
+that is being uh generated by content
+
+840
+00:32:21,200 --> 00:32:23,839
+writers, they have to do so before the
+
+841
+00:32:23,839 --> 00:32:25,759
+content is generated the SEO team has to
+
+842
+00:32:25,759 --> 00:32:28,159
+put uh to put together an a brief for
+
+843
+00:32:28,159 --> 00:32:30,159
+that content. Now for creating that
+
+844
+00:32:30,159 --> 00:32:32,480
+brief, they have to go to multiple URLs
+
+845
+00:32:32,480 --> 00:32:35,038
+do extract all of their heading. So it's
+
+846
+00:32:35,038 --> 00:32:36,640
+a few different steps that they have to
+
+847
+00:32:36,640 --> 00:32:39,200
+take which can be done by claude coowork
+
+848
+00:32:39,200 --> 00:32:40,798
+automatically and you can see it now
+
+849
+00:32:40,798 --> 00:32:43,278
+here it has already clicked on lowdr and
+
+850
+00:32:43,278 --> 00:32:45,599
+it will just type in uh I think we have
+
+851
+00:32:45,599 --> 00:32:48,159
+given 10 right so it should it it will
+
+852
+00:32:48,159 --> 00:32:49,919
+type in 10 there and it will click on
+
+853
+00:32:49,919 --> 00:32:52,240
+apply it will do everything itself so
+
+854
+00:32:52,240 --> 00:32:53,919
+yeah sorry to come back to your question
+
+855
+00:32:53,919 --> 00:32:56,798
+that back links could be magical there
+
+856
+00:32:56,798 --> 00:32:58,720
+because the back links uh we have to do
+
+857
+00:32:58,720 --> 00:33:01,200
+a lot of filtering of the website so we
+
+858
+00:33:01,200 --> 00:33:03,759
+can just tell it go look open this site
+
+859
+00:33:03,759 --> 00:33:06,480
+in in keywords in site explorer. Look at
+
+860
+00:33:06,480 --> 00:33:08,240
+the traffic graph. If it is going down
+
+861
+00:33:08,240 --> 00:33:10,880
+massively, skip that site. If it is not,
+
+862
+00:33:10,880 --> 00:33:12,558
+look at what organic keywords they're
+
+863
+00:33:12,558 --> 00:33:14,960
+ranking for. So all all of the things
+
+864
+00:33:14,960 --> 00:33:17,359
+that basically human is doing can be
+
+865
+00:33:17,359 --> 00:33:19,839
+sped up very quickly and then you can do
+
+866
+00:33:19,839 --> 00:33:21,519
+random checks or you can do things on
+
+867
+00:33:21,519 --> 00:33:23,679
+those lines. So now it has you can see
+
+868
+00:33:23,679 --> 00:33:26,240
+for yourself, right? Something that a
+
+869
+00:33:26,240 --> 00:33:27,759
+human would have done, it has already
+
+870
+00:33:27,759 --> 00:33:30,000
+done it and now it will also give
+
+871
+00:33:30,000 --> 00:33:32,558
+everything to you uh in in a format. So
+
+872
+00:33:32,558 --> 00:33:34,798
+you can see it already came up with five
+
+873
+00:33:34,798 --> 00:33:38,960
+like eight questions that has a a very
+
+874
+00:33:38,960 --> 00:33:41,278
+low DRI ranking for it. So you can just
+
+875
+00:33:41,278 --> 00:33:43,519
+go ahead and create a really good uh
+
+876
+00:33:43,519 --> 00:33:48,278
+blog around it and and just rank for it.
+
+877
+00:33:49,200 --> 00:33:52,079
+>> Awesome. And and so wait you were saying
+
+878
+00:33:52,079 --> 00:33:53,278
+you were sharing what you were going to
+
+879
+00:33:53,278 --> 00:33:55,599
+be telling your team.
+
+880
+00:33:55,599 --> 00:33:58,960
+>> Yeah. So uh uh right so what I'm going
+
+881
+00:33:58,960 --> 00:34:01,919
+what we'll be going uh be doing is try
+
+882
+00:34:01,919 --> 00:34:04,079
+to automate a lot of the the stuff that
+
+883
+00:34:04,079 --> 00:34:06,720
+needs a lot of manual work hours. Uh so
+
+884
+00:34:06,720 --> 00:34:08,960
+I was saying yeah the back links the
+
+885
+00:34:08,960 --> 00:34:10,878
+content side of things anything the
+
+886
+00:34:10,878 --> 00:34:13,838
+audits take us a lot of time even uh
+
+887
+00:34:13,838 --> 00:34:15,918
+like Google business profile uh side of
+
+888
+00:34:15,918 --> 00:34:18,719
+things replying to reviews also would be
+
+889
+00:34:18,719 --> 00:34:21,119
+would be great because uh what it can do
+
+890
+00:34:21,119 --> 00:34:23,519
+is it can just periodically every few
+
+891
+00:34:23,519 --> 00:34:25,838
+hours scan the Google business profile
+
+892
+00:34:25,838 --> 00:34:27,760
+and and see what new reviews has come in
+
+893
+00:34:27,760 --> 00:34:30,480
+and it can then follow the whole uh SOP
+
+894
+00:34:30,480 --> 00:34:32,800
+and automatically reply to those reviews
+
+895
+00:34:32,800 --> 00:34:35,119
+without you need to be actually doing
+
+896
+00:34:35,119 --> 00:34:36,878
+anything.
+
+897
+00:34:36,878 --> 00:34:39,199
+>> So a few different things. Yeah.
+
+898
+00:34:39,199 --> 00:34:43,199
+>> Uh I mean anything that the human can do
+
+899
+00:34:43,199 --> 00:34:45,838
+is almost possible now with this.
+
+900
+00:34:45,838 --> 00:34:47,918
+>> So because it is going to use the system
+
+901
+00:34:47,918 --> 00:34:50,159
+as a human basically.
+
+902
+00:34:50,159 --> 00:34:51,358
+>> What are the things that are most
+
+903
+00:34:51,358 --> 00:34:54,960
+annoying using it right now?
+
+904
+00:34:54,960 --> 00:34:57,838
+>> The the credit limit is is really shitty
+
+905
+00:34:57,838 --> 00:35:00,320
+for the pro plan. So I started with the
+
+906
+00:35:00,320 --> 00:35:02,000
+pro plan which was 20 bucks a month
+
+907
+00:35:02,000 --> 00:35:04,880
+around around that and it hit the limit
+
+908
+00:35:04,880 --> 00:35:08,480
+very quickly. So it was not very uh uh
+
+909
+00:35:08,480 --> 00:35:11,838
+high limit for the pro plan. So I since
+
+910
+00:35:11,838 --> 00:35:14,239
+shifted to max plan it has a decent
+
+911
+00:35:14,239 --> 00:35:16,559
+enough I mean I haven't hit the limits
+
+912
+00:35:16,559 --> 00:35:18,639
+yet. So I'm assuming it has like five
+
+913
+00:35:18,639 --> 00:35:21,440
+five to 10 times more more credit limit
+
+914
+00:35:21,440 --> 00:35:24,000
+than the normal one. There's the $200
+
+915
+00:35:24,000 --> 00:35:26,559
+plan which has like 20 times more of the
+
+916
+00:35:26,559 --> 00:35:29,039
+of the $20 plan is what they are saying.
+
+917
+00:35:29,039 --> 00:35:31,440
+So if you if you're a heavy user of it
+
+918
+00:35:31,440 --> 00:35:34,000
+that that would be the best option. And
+
+919
+00:35:34,000 --> 00:35:36,079
+yeah one more thing is like this is just
+
+920
+00:35:36,079 --> 00:35:38,079
+SEO stuff that we are talking about so
+
+921
+00:35:38,079 --> 00:35:41,358
+far. This can do any work for you like
+
+922
+00:35:41,358 --> 00:35:43,039
+it because we are just talking about
+
+923
+00:35:43,039 --> 00:35:45,920
+SEO. It is not an SEO tool. It could
+
+924
+00:35:45,920 --> 00:35:48,079
+literally do anything and everything for
+
+925
+00:35:48,079 --> 00:35:50,639
+you. So, uh, any
+
+926
+00:35:50,639 --> 00:35:52,639
+>> I want to I want to ask because so it
+
+927
+00:35:52,639 --> 00:35:55,119
+needs I'm I'm I'm not I want to just
+
+928
+00:35:55,119 --> 00:35:56,400
+make sure I'm getting it right. It needs
+
+929
+00:35:56,400 --> 00:35:59,760
+permission to go into any website even
+
+930
+00:35:59,760 --> 00:36:02,880
+if it's just viewing the homepage.
+
+931
+00:36:02,880 --> 00:36:04,800
+>> Yeah. So, uh, let's actually do that.
+
+932
+00:36:04,800 --> 00:36:06,159
+Maybe for example,
+
+933
+00:36:06,159 --> 00:36:07,679
+>> because like if you wanted to actually
+
+934
+00:36:07,679 --> 00:36:09,280
+do some sort of research while you
+
+935
+00:36:09,280 --> 00:36:13,679
+sleep, it can't it I
+
+936
+00:36:13,679 --> 00:36:15,358
+>> So, let's actually try it out. Like for
+
+937
+00:36:15,358 --> 00:36:17,199
+example, I've not opened the verge.com
+
+938
+00:36:17,199 --> 00:36:20,000
+at all. So I I'll show you how how it it
+
+939
+00:36:20,000 --> 00:36:22,159
+gives a prompt. So it will now
+
+940
+00:36:22,159 --> 00:36:24,400
+>> uh it's going to send a request.
+
+941
+00:36:24,400 --> 00:36:26,000
+>> Okay.
+
+942
+00:36:26,000 --> 00:36:28,480
+Perform
+
+943
+00:36:28,480 --> 00:36:29,519
+and we can see it.
+
+944
+00:36:29,519 --> 00:36:30,960
+>> It has opened the new term. Yeah.
+
+945
+00:36:30,960 --> 00:36:31,280
+>> Yeah.
+
+946
+00:36:31,280 --> 00:36:34,159
+>> Yeah. It has opened the Yeah. So this is
+
+947
+00:36:34,159 --> 00:36:36,400
+how it will show like claude wants to
+
+948
+00:36:36,400 --> 00:36:38,800
+navigate to this and once you do always
+
+949
+00:36:38,800 --> 00:36:41,199
+allow actions on this site after that it
+
+950
+00:36:41,199 --> 00:36:43,280
+will just do everything. But for this
+
+951
+00:36:43,280 --> 00:36:45,599
+this it will it will ask you for this
+
+952
+00:36:45,599 --> 00:36:47,920
+permission. So I mean maybe claw should
+
+953
+00:36:47,920 --> 00:36:50,719
+actually think about I I the whole
+
+954
+00:36:50,719 --> 00:36:52,400
+permission. Yeah always allow something
+
+955
+00:36:52,400 --> 00:36:54,559
+on those lines but that is not there
+
+956
+00:36:54,559 --> 00:36:57,119
+right now for for the time being.
+
+957
+00:36:57,119 --> 00:37:00,639
+>> Have you looked into settings?
+
+958
+00:37:00,639 --> 00:37:03,119
+>> I have not actually maybe maybe they
+
+959
+00:37:03,119 --> 00:37:05,599
+already have an option. Let's yeah let's
+
+960
+00:37:05,599 --> 00:37:08,480
+see. So, if I go to settings,
+
+961
+00:37:08,480 --> 00:37:12,520
+uh maybe capabilities,
+
+962
+00:37:13,358 --> 00:37:15,920
+>> memory skills,
+
+963
+00:37:15,920 --> 00:37:17,519
+>> I'm sure someone in the comments is
+
+964
+00:37:17,519 --> 00:37:19,199
+going to let us know.
+
+965
+00:37:19,199 --> 00:37:21,599
+>> Yeah, exactly. Uh so, desktop app
+
+966
+00:37:21,599 --> 00:37:24,599
+general.
+
+967
+00:37:27,358 --> 00:37:29,199
+>> Interesting.
+
+968
+00:37:29,199 --> 00:37:31,199
+>> Yeah, probably I'll have to find that
+
+969
+00:37:31,199 --> 00:37:35,679
+out. Let's I just let's ask this uh uh
+
+970
+00:37:35,679 --> 00:37:38,320
+can I
+
+971
+00:37:38,320 --> 00:37:43,440
+auto permission for opening any site to
+
+972
+00:37:43,440 --> 00:37:46,320
+to plot co
+
+973
+00:37:46,320 --> 00:37:50,079
+instead of uh manually allowing each
+
+974
+00:37:50,079 --> 00:37:55,119
+site. Let's see how what it says.
+
+975
+00:37:55,119 --> 00:37:57,920
+Are there any other um are there any
+
+976
+00:37:57,920 --> 00:37:59,920
+other like
+
+977
+00:37:59,920 --> 00:38:02,800
+SEO methods that you do maybe different
+
+978
+00:38:02,800 --> 00:38:05,679
+than other SEOs that you're excited to
+
+979
+00:38:05,679 --> 00:38:09,319
+automate with Claude?
+
+980
+00:38:09,760 --> 00:38:14,279
+>> That's a good question. uh
+
+981
+00:38:14,400 --> 00:38:15,838
+haven't really I mean thought about this
+
+982
+00:38:15,838 --> 00:38:20,159
+in terms of difference but uh uh but at
+
+983
+00:38:20,159 --> 00:38:22,320
+least anything and everything that you
+
+984
+00:38:22,320 --> 00:38:24,480
+do manually can be done by this. So
+
+985
+00:38:24,480 --> 00:38:26,719
+anything maybe and this needs more uh
+
+986
+00:38:26,719 --> 00:38:29,599
+more looking into at my part that what
+
+987
+00:38:29,599 --> 00:38:30,960
+are the things that we do maybe
+
+988
+00:38:30,960 --> 00:38:33,119
+differently or or things on those lines.
+
+989
+00:38:33,119 --> 00:38:34,559
+>> Yeah, you just you just started playing
+
+990
+00:38:34,559 --> 00:38:36,159
+playing around with it and I'm and I'm
+
+991
+00:38:36,159 --> 00:38:38,400
+like oh man Serveves is is loving this.
+
+992
+00:38:38,400 --> 00:38:39,920
+let's get him on the podcast to talk
+
+993
+00:38:39,920 --> 00:38:42,079
+about it and like and this is exactly
+
+994
+00:38:42,079 --> 00:38:44,320
+what I wanted. So I like I'm super hyped
+
+995
+00:38:44,320 --> 00:38:46,400
+that you did this
+
+996
+00:38:46,400 --> 00:38:47,838
+>> and it's actually saying currently there
+
+997
+00:38:47,838 --> 00:38:49,280
+isn't a setting to give blanket
+
+998
+00:38:49,280 --> 00:38:53,959
+permission but yeah if
+
+999
+00:38:54,159 --> 00:38:57,039
+yeah so so that it does need the that
+
+1000
+00:38:57,039 --> 00:38:59,039
+initial uh thing. So yeah, maybe it's
+
+1001
+00:38:59,039 --> 00:39:02,559
+not fully automatic yet,
+
+1002
+00:39:02,559 --> 00:39:05,440
+but in future, I mean, it's just one
+
+1003
+00:39:05,440 --> 00:39:08,000
+update away whenever cloud co-work does
+
+1004
+00:39:08,000 --> 00:39:09,039
+this.
+
+1005
+00:39:09,039 --> 00:39:10,320
+>> But yeah, that that is the current
+
+1006
+00:39:10,320 --> 00:39:12,719
+situation that if you open a new site
+
+1007
+00:39:12,719 --> 00:39:15,920
+for for it to actually do any uh action
+
+1008
+00:39:15,920 --> 00:39:17,838
+on it, you need to allow it once and
+
+1009
+00:39:17,838 --> 00:39:20,000
+just select like always allow for that
+
+1010
+00:39:20,000 --> 00:39:20,639
+site.
+
+1011
+00:39:20,639 --> 00:39:22,480
+>> Yeah. And it also shows here that the
+
+1012
+00:39:22,480 --> 00:39:24,639
+cloud is active in this group. And you
+
+1013
+00:39:24,639 --> 00:39:28,639
+you can open the chat from here. And uh
+
+1014
+00:39:28,639 --> 00:39:30,719
+just by this line you can understand
+
+1015
+00:39:30,719 --> 00:39:33,519
+that you see uh when I was last time
+
+1016
+00:39:33,519 --> 00:39:35,440
+looking at it, it was it's actually
+
+1017
+00:39:35,440 --> 00:39:37,440
+doing the on page SEO audit for us. If
+
+1018
+00:39:37,440 --> 00:39:38,559
+if correct
+
+1019
+00:39:38,559 --> 00:39:40,719
+>> the very least it can look through SERs
+
+1020
+00:39:40,719 --> 00:39:43,760
+and find lowhanging fruit SERs just
+
+1021
+00:39:43,760 --> 00:39:47,599
+looking at page titles and URL slugs
+
+1022
+00:39:47,599 --> 00:39:48,079
+>> uh
+
+1023
+00:39:48,079 --> 00:39:49,119
+>> everything. Yeah.
+
+1024
+00:39:49,119 --> 00:39:51,280
+>> Yeah. and and and the snippets, it can
+
+1025
+00:39:51,280 --> 00:39:55,440
+it can still it can still probably do a
+
+1026
+00:39:55,440 --> 00:39:57,679
+a like somewhat sufficient job at
+
+1027
+00:39:57,679 --> 00:40:01,119
+finding lowhanging fruit keywords,
+
+1028
+00:40:01,119 --> 00:40:03,039
+>> right? So, one thing, one important
+
+1029
+00:40:03,039 --> 00:40:06,480
+thing is that this is not like a new AI
+
+1030
+00:40:06,480 --> 00:40:08,559
+or anything. It still does the same
+
+1031
+00:40:08,559 --> 00:40:10,480
+thing that Chad, GP, applaud were doing,
+
+1032
+00:40:10,480 --> 00:40:12,960
+but the difference is for you to
+
+1033
+00:40:12,960 --> 00:40:14,639
+actually come up with everything, you
+
+1034
+00:40:14,639 --> 00:40:17,280
+had to do all of the basic research and
+
+1035
+00:40:17,280 --> 00:40:19,838
+then give it to to Chad GPT for it to
+
+1036
+00:40:19,838 --> 00:40:22,639
+make sense. That is eliminated here that
+
+1037
+00:40:22,639 --> 00:40:25,920
+now this can do it itself and present
+
+1038
+00:40:25,920 --> 00:40:27,519
+you with everything and then it can
+
+1039
+00:40:27,519 --> 00:40:29,119
+actually go ahead and execute that for
+
+1040
+00:40:29,119 --> 00:40:31,679
+you as well. So maybe one thing I'm I'm
+
+1041
+00:40:31,679 --> 00:40:35,519
+uh kind of thinking about is uh also
+
+1042
+00:40:35,519 --> 00:40:37,358
+giving and yeah this is it's a
+
+1043
+00:40:37,358 --> 00:40:39,119
+double-edged sword and giving it access
+
+1044
+00:40:39,119 --> 00:40:42,079
+to to your emails and stuff. So it can
+
+1045
+00:40:42,079 --> 00:40:44,320
+also act as a as a full VA for that
+
+1046
+00:40:44,320 --> 00:40:46,400
+matter.
+
+1047
+00:40:46,400 --> 00:40:49,039
+Yeah, a lot of people are I mean I I was
+
+1048
+00:40:49,039 --> 00:40:52,320
+talking with Ram Barowette, my one of my
+
+1049
+00:40:52,320 --> 00:40:54,480
+business partners before this call and
+
+1050
+00:40:54,480 --> 00:40:56,800
+Ram has been on the show before as well
+
+1051
+00:40:56,800 --> 00:40:58,880
+and yeah Ram was Ram was telling me
+
+1052
+00:40:58,880 --> 00:41:00,480
+about all of that and Ram is going to
+
+1053
+00:41:00,480 --> 00:41:02,559
+come on the show and and show some cloud
+
+1054
+00:41:02,559 --> 00:41:04,559
+stuff too and he was saying that he's so
+
+1055
+00:41:04,559 --> 00:41:06,960
+excited like everyone's talking about
+
+1056
+00:41:06,960 --> 00:41:08,239
+everyone is talking about this.
+
+1057
+00:41:08,239 --> 00:41:10,400
+>> True true viral.
+
+1058
+00:41:10,400 --> 00:41:13,119
+>> I just actually did Yeah. I I mean I did
+
+1059
+00:41:13,119 --> 00:41:16,079
+a thread on claude coowork just today
+
+1060
+00:41:16,079 --> 00:41:18,480
+and it it's just going crazy viral. I
+
+1061
+00:41:18,480 --> 00:41:20,400
+mean people are actually actively look
+
+1062
+00:41:20,400 --> 00:41:23,280
+looking for it. It uh it's this one and
+
+1063
+00:41:23,280 --> 00:41:25,599
+it cla is a literal cheat code for SEO
+
+1064
+00:41:25,599 --> 00:41:27,838
+and it's been about four five hours of
+
+1065
+00:41:27,838 --> 00:41:28,480
+just growing.
+
+1066
+00:41:28,480 --> 00:41:30,719
+>> I could take any local service business
+
+1067
+00:41:30,719 --> 00:41:34,079
+to $100,000 a month in 90 days using
+
+1068
+00:41:34,079 --> 00:41:36,880
+just cloud co-work. Here is exactly how
+
+1069
+00:41:36,880 --> 00:41:39,280
+I do it. Oh man, you know what I would
+
+1070
+00:41:39,280 --> 00:41:40,880
+>> and it has all of the prompts,
+
+1071
+00:41:40,880 --> 00:41:43,679
+everything. So actually there's this
+
+1072
+00:41:43,679 --> 00:41:44,400
+stuff.
+
+1073
+00:41:44,400 --> 00:41:46,000
+>> Dude, you come up with the greatest
+
+1074
+00:41:46,000 --> 00:41:47,760
+hooks as well.
+
+1075
+00:41:47,760 --> 00:41:49,519
+>> Like I love sharing your stuff on the
+
+1076
+00:41:49,519 --> 00:41:51,280
+show because it's like it's always going
+
+1077
+00:41:51,280 --> 00:41:54,079
+to be fire,
+
+1078
+00:41:54,079 --> 00:41:55,760
+>> right? And that is why I've been so
+
+1079
+00:41:55,760 --> 00:41:59,119
+excited about just using this. I mean, I
+
+1080
+00:41:59,119 --> 00:42:01,920
+I have haven't slept in like 2 days and
+
+1081
+00:42:01,920 --> 00:42:05,039
+I I just I'm up till like 3:00 a.m. and
+
+1082
+00:42:05,039 --> 00:42:07,838
+just exploring what what else can I do?
+
+1083
+00:42:07,838 --> 00:42:09,440
+It's more about like coming up with
+
+1084
+00:42:09,440 --> 00:42:12,318
+ideas where okay, where can I just make
+
+1085
+00:42:12,318 --> 00:42:14,480
+it replace me and just do that work for
+
+1086
+00:42:14,480 --> 00:42:16,480
+me. So that is all I'm just doing right
+
+1087
+00:42:16,480 --> 00:42:20,079
+now. Mostly SEO. That was me last last
+
+1088
+00:42:20,079 --> 00:42:22,880
+week when when uh DIG relaunched and I
+
+1089
+00:42:22,880 --> 00:42:25,838
+was up until 3:00 a.m. And then and so
+
+1090
+00:42:25,838 --> 00:42:28,400
+what I did is I just shouted my loud
+
+1091
+00:42:28,400 --> 00:42:31,119
+mouth all over X and the post went like
+
+1092
+00:42:31,119 --> 00:42:36,800
+pretty viral and then uh and then Dig
+
+1093
+00:42:36,800 --> 00:42:38,559
+were like we we're going to like
+
+1094
+00:42:38,559 --> 00:42:40,000
+basically first of all we're going to
+
+1095
+00:42:40,000 --> 00:42:41,679
+focus on anybody who has talked about
+
+1096
+00:42:41,679 --> 00:42:44,239
+using Dig for parasite SEO. Anybody and
+
+1097
+00:42:44,239 --> 00:42:45,679
+of course I was on that list. So they
+
+1098
+00:42:45,679 --> 00:42:47,519
+they killed like all of my accounts, all
+
+1099
+00:42:47,519 --> 00:42:50,159
+of my communities and and then they went
+
+1100
+00:42:50,159 --> 00:42:52,079
+after like just the broader SEO
+
+1101
+00:42:52,079 --> 00:42:54,239
+communities as a whole and and after
+
+1102
+00:42:54,239 --> 00:42:56,559
+SEOs as a whole. But but that was me
+
+1103
+00:42:56,559 --> 00:42:59,039
+that that was me last week with Dig was
+
+1104
+00:42:59,039 --> 00:43:01,440
+like I I know I should sleep. It's 3:00
+
+1105
+00:43:01,440 --> 00:43:04,079
+a.m. I got to create another community.
+
+1106
+00:43:04,079 --> 00:43:07,519
+I got to open another account.
+
+1107
+00:43:07,519 --> 00:43:09,679
+>> True. And that's that's exactly I'm I'm
+
+1108
+00:43:09,679 --> 00:43:11,440
+at right now. I'm just exploring
+
+1109
+00:43:11,440 --> 00:43:12,318
+everything. But
+
+1110
+00:43:12,318 --> 00:43:13,679
+>> what else can I do with what else can I
+
+1111
+00:43:13,679 --> 00:43:15,119
+automate? I got to I'm going to automate
+
+1112
+00:43:15,119 --> 00:43:16,159
+this thing. I'm going to automate this
+
+1113
+00:43:16,159 --> 00:43:17,760
+thing. It's You know what? Actually,
+
+1114
+00:43:17,760 --> 00:43:19,280
+I've been watching Dude, I don't know if
+
+1115
+00:43:19,280 --> 00:43:20,559
+you ever seen this. I've been watching
+
+1116
+00:43:20,559 --> 00:43:23,199
+on TikTok people get 3D printers and
+
+1117
+00:43:23,199 --> 00:43:25,599
+then they just go down this like rabbit
+
+1118
+00:43:25,599 --> 00:43:28,000
+hole of trying to 3D print literally
+
+1119
+00:43:28,000 --> 00:43:29,920
+everything and including things that
+
+1120
+00:43:29,920 --> 00:43:32,960
+they don't even need to 3D print. I I
+
+1121
+00:43:32,960 --> 00:43:35,199
+don't need Oh, I don't need like a a
+
+1122
+00:43:35,199 --> 00:43:37,199
+couch holder for my for my phone, but
+
+1123
+00:43:37,199 --> 00:43:40,400
+I'm going to 3D print it anyway. Like
+
+1124
+00:43:40,400 --> 00:43:42,400
+>> I already have like 10 combs. I'm going
+
+1125
+00:43:42,400 --> 00:43:45,519
+to 3D print 15 more.
+
+1126
+00:43:45,519 --> 00:43:47,358
+>> Same when you get like an air fryer, you
+
+1127
+00:43:47,358 --> 00:43:49,119
+you just want to air fry everything to
+
+1128
+00:43:49,119 --> 00:43:50,960
+see, okay, how how it does how it turns
+
+1129
+00:43:50,960 --> 00:43:51,280
+out.
+
+1130
+00:43:51,280 --> 00:43:53,280
+>> Yo, let's automate everything. We got to
+
+1131
+00:43:53,280 --> 00:43:56,000
+automate everything.
+
+1132
+00:43:56,000 --> 00:43:57,838
+>> And I'm I'm just in that phase and it's
+
+1133
+00:43:57,838 --> 00:43:58,159
+like
+
+1134
+00:43:58,159 --> 00:44:01,119
+>> it's 5:00 a.m. and and I'm like
+
+1135
+00:44:01,119 --> 00:44:02,159
+>> and I'm automating
+
+1136
+00:44:02,159 --> 00:44:04,480
+>> and I am it's like 1:00 a.m. already and
+
+1137
+00:44:04,480 --> 00:44:06,960
+I'm I'm still going. It's literally 1:00
+
+1138
+00:44:06,960 --> 00:44:09,519
+a.m. It's literally 1:00 a.m. for you
+
+1139
+00:44:09,519 --> 00:44:12,480
+>> and and just yapping about co all right
+
+1140
+00:44:12,480 --> 00:44:14,079
+now.
+
+1141
+00:44:14,079 --> 00:44:16,000
+>> Oh man, Saresh, thank you so much for
+
+1142
+00:44:16,000 --> 00:44:17,760
+coming on the show and for sharing all
+
+1143
+00:44:17,760 --> 00:44:20,400
+of this and I love having you on and I'm
+
+1144
+00:44:20,400 --> 00:44:21,679
+looking forward to the next one.
+
+1145
+00:44:21,679 --> 00:44:23,760
+>> I just love the show. I just love the
+
+1146
+00:44:23,760 --> 00:44:26,318
+show. I I follow your content and I mean
+
+1147
+00:44:26,318 --> 00:44:30,000
+superb content. So keep that up 100% and
+
+1148
+00:44:30,000 --> 00:44:32,559
+I Yeah, we'll come up with more of such
+
+1149
+00:44:32,559 --> 00:44:34,639
+stuff and share with everyone here.
+
+1150
+00:44:34,639 --> 00:44:36,480
+>> Oh yeah. So, where uh where should
+
+1151
+00:44:36,480 --> 00:44:38,239
+everybody find you for people who aren't
+
+1152
+00:44:38,239 --> 00:44:40,639
+already following you?
+
+1153
+00:44:40,639 --> 00:44:44,159
+>> Find me on Twitter mostly and u I have
+
+1154
+00:44:44,159 --> 00:44:46,480
+YouTube as well and my uh our agency
+
+1155
+00:44:46,480 --> 00:44:48,719
+site is alentraarketing.com.
+
+1156
+00:44:48,719 --> 00:44:50,400
+Try that out there as well. But yeah,
+
+1157
+00:44:50,400 --> 00:44:52,559
+Twitter is where I'm like active all the
+
+1158
+00:44:52,559 --> 00:44:53,440
+time.
+
+1159
+00:44:53,440 --> 00:44:55,440
+>> So, feel free to ping at any point.
+
+1160
+00:44:55,440 --> 00:44:57,358
+>> All of all of your links and any of the
+
+1161
+00:44:57,358 --> 00:44:59,440
+documents that we share today will be in
+
+1162
+00:44:59,440 --> 00:45:02,639
+the description for the show. And that
+
+1163
+00:45:02,639 --> 00:45:05,199
+is everything that we have got for you.
+
+1164
+00:45:05,199 --> 00:45:07,280
+on this episode. This episode I don't
+
+1165
+00:45:07,280 --> 00:45:08,559
+even know. I think it's like I think
+
+1166
+00:45:08,559 --> 00:45:13,679
+it's 937 of the Edward Show. 937
+
+1167
+00:45:13,679 --> 00:45:17,280
+days in a row doing this podcast. I'm
+
+1168
+00:45:17,280 --> 00:45:19,519
+getting a cold. I like ducked out for a
+
+1169
+00:45:19,519 --> 00:45:21,519
+second to grab a tissue box.
+
+1170
+00:45:21,519 --> 00:45:23,440
+>> I was wiping my nose. I'm getting a cold
+
+1171
+00:45:23,440 --> 00:45:25,519
+and I do this show no matter what. And
+
+1172
+00:45:25,519 --> 00:45:27,679
+so does so does Sarveesh cuz it's 1:00
+
+1173
+00:45:27,679 --> 00:45:29,519
+a.m. for you and you're still you're
+
+1174
+00:45:29,519 --> 00:45:29,920
+still doing
+
+1175
+00:45:29,920 --> 00:45:31,199
+>> Yeah, but I mean your level of
+
+1176
+00:45:31,199 --> 00:45:33,599
+consistency is just unparalleled. So,
+
+1177
+00:45:33,599 --> 00:45:35,599
+I'm no way close to that. Maybe.
+
+1178
+00:45:35,599 --> 00:45:38,480
+>> Thank you. Yep. 937
+
+1179
+00:45:38,480 --> 00:45:40,239
+days in a row. If you watched this on
+
+1180
+00:45:40,239 --> 00:45:42,079
+YouTube, thank you so much for watching.
+
+1181
+00:45:42,079 --> 00:45:44,239
+For anybody who listened on Spotify or
+
+1182
+00:45:44,239 --> 00:45:46,000
+Apple Podcast, probably not many of you,
+
+1183
+00:45:46,000 --> 00:45:47,358
+but if you did, thank you so much for
+
+1184
+00:45:47,358 --> 00:45:50,239
+listening. And I will talk to you again
+
+1185
+00:45:50,239 --> 00:45:53,838
+tomorrow. Bye now.
+
