@@ -1,0 +1,30 @@
+.
+├── _Claude Projects - Master List.md
+├── AI Orchestration.md
+├── Audio Editing Automation.md
+├── Bromley Mindfulness Marketing.md
+├── Bromley Mindfulness Newsletters.md
+├── Bromley Mindfulness website 2026.md
+├── Educational article creator.md
+├── Email Composer.md
+├── Event Launch Management.md
+├── Facebook Marketing Guide.md
+├── Internal Comms for Barclays.md
+├── MBR Course Content.md
+├── Meditation Class Recording Automation.md
+├── new-podcast-on-beditation.md
+├── Progress Updates Project.md
+├── Researcher Project (Broken).md
+├── Resilience 2026.md
+├── Security.md
+├── Smart Planning Tree.md
+├── SRT Cleaner.md
+├── The Meditation Course Marketing.md
+├── The Meta Project.md
+├── The Transcription Project.md
+├── The Wisdom Project.md
+├── Transcript Cleaner.md
+├── tree.txt
+└── Video Creator.md
+
+1 directory, 27 files
